@@ -1,0 +1,403 @@
+[
+  {
+    "company": {
+      "name": "Apar Advertisers Ltd",
+      "slug": "apar-advertisers",
+      "industry": "Media & Out-of-Home (OOH) Advertising",
+      "sector": "Consumer",
+      "business_description": "Provides outdoor advertising and Out-of-Home (OOH) media solutions across India, managing urban and rural hoardings, railway/bus branding, kiosks, and mall media.",
+      "business_model": "Media planning, campaign execution, and OOH display inventory leasing across transit and retail formats.",
+      "competitive_advantages": [
+        "Pan-India OOH media network across transit & urban/rural hoardings",
+        "100% Fresh Issue proceeds supporting working capital and inventory expansion"
+      ],
+      "major_competitors": [],
+      "revenue_sources": [
+        { "segment": "OOH Hoardings & Transit Media", "share_pct": 100 }
+      ]
+    },
+    "ipo": {
+      "slug": "apar-advertisers",
+      "board_type": "sme",
+      "status": "open",
+      "exchange": "BSE SME",
+      "price_band_low": 71.0,
+      "price_band_high": 75.0,
+      "lot_size": 1600,
+      "total_issue_size_cr": 18.80,
+      "fresh_issue_cr": 18.80,
+      "ofs_cr": 0.0,
+      "anchor_allocated": true,
+      "data_updated_label": "19-Dec 12:37",
+      "purpose_of_ipo": [
+        { "object": "Working capital & OOH media asset expansion (Fresh Issue)", "amount_cr": 18.80 }
+      ],
+      "risk_level": "elevated"
+    },
+    "dates": {
+      "open_date": "2026-12-18",
+      "close_date": "2026-12-22",
+      "allotment_date": "2026-12-23",
+      "listing_date": "2026-12-28"
+    },
+    "subscription": {
+      "day_number": 2,
+      "snapshot_stage": "day_2_eod",
+      "qib_x": 0.0,
+      "nii_x": 0.0,
+      "retail_x": 0.0,
+      "total_x": 1.67
+    }
+  },
+  {
+    "company": {
+      "name": "NDR InvIT Trust",
+      "slug": "ndr-invit-trust",
+      "industry": "Infrastructure Investment Trust (Warehousing & Industrial Parks)",
+      "sector": "Energy & Infra",
+      "business_description": "SEBI-registered Infrastructure Investment Trust (InvIT) holding income-generating industrial and logistics warehousing assets across India.",
+      "business_model": "Long-term lease rental cash flows from industrial warehousing and logistics parks distributed to unitholders.",
+      "competitive_advantages": [
+        "Raised ₹337.50 Cr from anchor investors prior to public issue opening",
+        "Mix of ₹450 Cr fresh issue and ₹300 Cr OFS"
+      ],
+      "major_competitors": [],
+      "revenue_sources": [
+        { "segment": "Industrial & Warehousing Lease Rentals", "share_pct": 100 }
+      ]
+    },
+    "ipo": {
+      "slug": "ndr-invit-trust",
+      "board_type": "mainboard",
+      "status": "open",
+      "exchange": "NSE/BSE",
+      "price_band_low": 144.0,
+      "price_band_high": 145.0,
+      "lot_size": 103,
+      "total_issue_size_cr": 750.00,
+      "fresh_issue_cr": 450.00,
+      "ofs_cr": 300.00,
+      "anchor_allocated": true,
+      "data_updated_label": "19-Dec 12:34",
+      "purpose_of_ipo": [
+        { "object": "Acquisition of warehousing assets & debt repayment (Fresh Issue)", "amount_cr": 450.00 }
+      ],
+      "risk_level": "moderate"
+    },
+    "dates": {
+      "open_date": "2026-12-18",
+      "close_date": "2026-12-22",
+      "allotment_date": "2026-12-28",
+      "listing_date": "2026-12-31"
+    },
+    "subscription": {
+      "day_number": 2,
+      "snapshot_stage": "day_2_eod",
+      "qib_x": 0.01,
+      "nii_x": 0.02,
+      "retail_x": 0.0,
+      "total_x": 0.01
+    }
+  },
+  {
+    "company": {
+      "name": "Anjali Labtech Ltd",
+      "slug": "anjali-labtech",
+      "industry": "Lab-Grown Diamonds & MPCVD Semiconductor Tech",
+      "sector": "Industrials",
+      "business_description": "Vertically integrated lab-grown diamond (LGD) and technology company manufacturing MPCVD machines, rough LGDs, cut/polished jewelry, and diamond substrates for semiconductor and quantum applications.",
+      "business_model": "Captive MPCVD equipment engineering paired with LGD crystal growth, jewelry fabrication, and industrial diamond wafers.",
+      "competitive_advantages": [
+        "Vertical integration from MPCVD reactor design to finished diamonds & semiconductor wafers",
+        "Strong institutional & NII traction (3.09x overall by Day 2)"
+      ],
+      "major_competitors": [],
+      "revenue_sources": [
+        { "segment": "Lab-Grown Diamonds & Jewelry", "share_pct": 70 },
+        { "segment": "MPCVD Systems & Industrial Wafers", "share_pct": 30 }
+      ]
+    },
+    "ipo": {
+      "slug": "anjali-labtech",
+      "board_type": "mainboard",
+      "status": "open",
+      "exchange": "NSE/BSE",
+      "price_band_low": 512.0,
+      "price_band_high": 539.0,
+      "lot_size": 27,
+      "total_issue_size_cr": 1100.00,
+      "fresh_issue_cr": 925.00,
+      "ofs_cr": 175.00,
+      "anchor_allocated": true,
+      "data_updated_label": "19-Dec 12:37",
+      "purpose_of_ipo": [
+        { "object": "MPCVD capacity expansion & capital expenditure (Fresh Issue)", "amount_cr": 925.00 }
+      ],
+      "risk_level": "moderate"
+    },
+    "dates": {
+      "open_date": "2026-12-18",
+      "close_date": "2026-12-22",
+      "allotment_date": "2026-12-23",
+      "listing_date": "2026-12-28"
+    },
+    "subscription": {
+      "day_number": 2,
+      "snapshot_stage": "day_2_eod",
+      "qib_x": 0.0,
+      "nii_x": 0.0,
+      "retail_x": 0.0,
+      "total_x": 3.09
+    }
+  },
+  {
+    "company": {
+      "name": "Carlsberg India Ltd",
+      "slug": "carlsberg-india",
+      "industry": "Alcoholic Beverages & Brewing",
+      "sector": "Consumer",
+      "business_description": "Part of the global Carlsberg Group, Carlsberg India manufactures, markets, and distributes beer brands including Carlsberg, Tuborg, and 1664 Blanc across India.",
+      "business_model": "Pan-India brewing and distribution network serving on-trade and off-trade beverage retail channels.",
+      "competitive_advantages": [
+        "Iconic flagship brands (Carlsberg, Tuborg, 1664 Blanc) with national distribution scale",
+        "Strong early NII demand (5.44x NII, 2.15x Retail, 2.32x Total)"
+      ],
+      "major_competitors": [
+        { "name": "United Breweries Ltd", "pe_ratio": null, "pb_ratio": null, "ev_ebitda": null, "rev_growth_pct": null, "pat_growth_pct": null, "mcap_cr": null }
+      ],
+      "revenue_sources": [
+        { "segment": "Brewed Beverages (Carlsberg, Tuborg, 1664 Blanc)", "share_pct": 100 }
+      ]
+    },
+    "ipo": {
+      "slug": "carlsberg-india",
+      "board_type": "mainboard",
+      "status": "open",
+      "exchange": "NSE/BSE",
+      "price_band_low": 404.0,
+      "price_band_high": 425.0,
+      "lot_size": 35,
+      "total_issue_size_cr": 3672.80,
+      "fresh_issue_cr": 0.0,
+      "ofs_cr": 3672.80,
+      "anchor_allocated": true,
+      "data_updated_label": "19-Dec 12:37",
+      "purpose_of_ipo": [
+        { "object": "100% Offer for Sale by South Asian Breweries Pte. Ltd.", "amount_cr": 3672.80 }
+      ],
+      "risk_level": "moderate"
+    },
+    "dates": {
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "allotment_date": "2026-12-22",
+      "listing_date": "2026-12-24"
+    },
+    "subscription": {
+      "day_number": 3,
+      "snapshot_stage": "day_2_eod",
+      "qib_x": 0.28,
+      "nii_x": 5.44,
+      "retail_x": 2.15,
+      "total_x": 2.32
+    }
+  },
+  {
+    "company": {
+      "name": "Hotel Polo Towers Ltd",
+      "slug": "hotel-polo-towers",
+      "industry": "Hospitality, Hotels & Resorts",
+      "sector": "Consumer",
+      "business_description": "Develops, owns, and manages upscale and midscale hotels and resorts across Northeast, East, and North India under the Polo, Max, and Chapter Hotels brands.",
+      "business_model": "Room inventory + high-volume F&B and MICE hospitality operations.",
+      "competitive_advantages": [
+        "Largest hotel group across Northeast India's Seven Sister States"
+      ],
+      "major_competitors": [],
+      "revenue_sources": [
+        { "segment": "Room Revenue, F&B & MICE", "share_pct": 100 }
+      ]
+    },
+    "ipo": {
+      "slug": "hotel-polo-towers",
+      "board_type": "mainboard",
+      "status": "open",
+      "exchange": "NSE/BSE",
+      "price_band_low": 255.0,
+      "price_band_high": 268.0,
+      "lot_size": 55,
+      "total_issue_size_cr": 418.00,
+      "fresh_issue_cr": 250.00,
+      "ofs_cr": 168.00,
+      "anchor_allocated": true,
+      "data_updated_label": "19-Dec 12:34",
+      "purpose_of_ipo": [
+        { "object": "Hotel expansion & debt reduction (Fresh Issue)", "amount_cr": 250.00 }
+      ],
+      "risk_level": "elevated"
+    },
+    "dates": {
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "allotment_date": "2026-12-22",
+      "listing_date": "2026-12-24"
+    },
+    "subscription": {
+      "day_number": 3,
+      "snapshot_stage": "day_2_eod",
+      "qib_x": 0.0,
+      "nii_x": 0.0,
+      "retail_x": 0.0,
+      "total_x": 0.09
+    }
+  },
+  {
+    "company": {
+      "name": "Harit Industries Ltd",
+      "slug": "harit-industries",
+      "industry": "Home Textiles Manufacturing",
+      "sector": "Consumer",
+      "business_description": "Integrated home-textile manufacturer handling in-house design, weaving, dyeing, digital printing, embroidery, and finishing for curtains and upholstery.",
+      "business_model": "B2B and branded home textile sales plus fabric processing job-work.",
+      "competitive_advantages": [
+        "Integrated in-house textile dyeing, digital printing, and finishing lines",
+        "100% Fresh Issue of ₹70.00 Cr"
+      ],
+      "major_competitors": [],
+      "revenue_sources": [
+        { "segment": "Curtain Fabrics, Upholstery & Processing", "share_pct": 100 }
+      ]
+    },
+    "ipo": {
+      "slug": "harit-industries",
+      "board_type": "sme",
+      "status": "open",
+      "exchange": "NSE SME",
+      "price_band_low": 114.0,
+      "price_band_high": 120.0,
+      "lot_size": 1200,
+      "total_issue_size_cr": 70.00,
+      "fresh_issue_cr": 70.00,
+      "ofs_cr": 0.0,
+      "anchor_allocated": false,
+      "data_updated_label": "19-Dec 12:37",
+      "purpose_of_ipo": [
+        { "object": "Manufacturing expansion & working capital (Fresh Issue)", "amount_cr": 70.00 }
+      ],
+      "risk_level": "elevated"
+    },
+    "dates": {
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "allotment_date": "2026-12-22",
+      "listing_date": "2026-12-24"
+    },
+    "subscription": {
+      "day_number": 3,
+      "snapshot_stage": "day_2_eod",
+      "qib_x": 0.0,
+      "nii_x": 0.0,
+      "retail_x": 0.0,
+      "total_x": 1.63
+    }
+  },
+  {
+    "company": {
+      "name": "Ujin Pharma Ltd",
+      "slug": "ujin-pharma",
+      "industry": "Specialty Chemicals & Pharma Raw Materials Distribution",
+      "sector": "Chemicals",
+      "business_description": "B2B chemical distribution company importing and supplying 100+ industrial solvents, specialty chemicals, acids, monomers, and pharma raw materials.",
+      "business_model": "B2B chemical import/distribution serving pharmaceuticals, agrochemicals, paints, and packaging plus solvent recycling.",
+      "competitive_advantages": [
+        "Institutional QIB demand at 2.76x supporting 1.42x overall subscription"
+      ],
+      "major_competitors": [],
+      "revenue_sources": [
+        { "segment": "Specialty Chemicals & Industrial Solvents", "share_pct": 100 }
+      ]
+    },
+    "ipo": {
+      "slug": "ujin-pharma",
+      "board_type": "mainboard",
+      "status": "open",
+      "exchange": "NSE/BSE",
+      "price_band_low": 145.0,
+      "price_band_high": 153.0,
+      "lot_size": 90,
+      "total_issue_size_cr": 293.02,
+      "fresh_issue_cr": 181.60,
+      "ofs_cr": 111.42,
+      "anchor_allocated": true,
+      "data_updated_label": "19-Dec 12:37",
+      "purpose_of_ipo": [
+        { "object": "Working capital & general corporate purposes (Fresh Issue)", "amount_cr": 181.60 }
+      ],
+      "risk_level": "moderate"
+    },
+    "dates": {
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "allotment_date": "2026-12-22",
+      "listing_date": "2026-12-24"
+    },
+    "subscription": {
+      "day_number": 3,
+      "snapshot_stage": "day_2_eod",
+      "qib_x": 2.76,
+      "nii_x": 0.0,
+      "retail_x": 0.0,
+      "total_x": 1.42
+    }
+  },
+  {
+    "company": {
+      "name": "APPL Containers Ltd",
+      "slug": "appl-containers",
+      "industry": "ISO Shipping & BESS Containers Manufacturing",
+      "sector": "Industrials",
+      "business_description": "Manufactures standard and specialized ISO shipping containers including high-cube, refrigerated, cement tank, and Battery Energy Storage System (BESS) containers under Make in India.",
+      "business_model": "Container fabrication, specialized BESS enclosures, and container leasing.",
+      "competitive_advantages": [
+        "Strong QIB demand at 10.71x driving 3.73x overall subscription",
+        "Exposure to domestic ISO & BESS container demand"
+      ],
+      "major_competitors": [],
+      "revenue_sources": [
+        { "segment": "ISO & Specialized BESS Containers", "share_pct": 100 }
+      ]
+    },
+    "ipo": {
+      "slug": "appl-containers",
+      "board_type": "mainboard",
+      "status": "open",
+      "exchange": "NSE/BSE",
+      "price_band_low": 774.0,
+      "price_band_high": 819.0,
+      "lot_size": 18,
+      "total_issue_size_cr": 306.72,
+      "fresh_issue_cr": 100.74,
+      "ofs_cr": 205.98,
+      "anchor_allocated": true,
+      "data_updated_label": "19-Dec 12:37",
+      "purpose_of_ipo": [
+        { "object": "Manufacturing capacity & working capital (Fresh Issue)", "amount_cr": 100.74 }
+      ],
+      "risk_level": "moderate"
+    },
+    "dates": {
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "allotment_date": "2026-12-22",
+      "listing_date": "2026-12-24"
+    },
+    "subscription": {
+      "day_number": 3,
+      "snapshot_stage": "day_2_eod",
+      "qib_x": 10.71,
+      "nii_x": 0.71,
+      "retail_x": 1.04,
+      "total_x": 3.73
+    }
+  }
+]

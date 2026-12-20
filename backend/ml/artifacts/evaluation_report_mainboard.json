@@ -1,0 +1,5032 @@
+{
+  "version_tag": "v1.0.0-mainboard-nogmp",
+  "board_scope": "mainboard",
+  "uses_gmp": false,
+  "trained_at": "2026-12-19T07:14:00.799711+00:00",
+  "dataset_type": "simulated_demo_benchmark",
+  "stages": {
+    "before_open": {
+      "winning_model": "catboost",
+      "ensemble_adopted": false,
+      "active_features": [
+        "revenue_cagr_3y_pct",
+        "pat_growth_pct",
+        "ebitda_margin_pct",
+        "debt_to_equity",
+        "roe_pct",
+        "roce_pct",
+        "eps_growth_pct",
+        "ocf_to_pat_ratio",
+        "ipo_pe_ratio",
+        "peer_median_pe",
+        "relative_pe_discount",
+        "is_loss_making",
+        "pb_ratio",
+        "ev_ebitda",
+        "nifty_5d_return_pct",
+        "nifty_10d_return_pct",
+        "nifty_30d_return_pct",
+        "india_vix",
+        "sector_30d_return_pct",
+        "market_breadth_adv_dec",
+        "recent_ipo_avg_gain_pct",
+        "log_issue_size_cr",
+        "fresh_issue_pct",
+        "ofs_pct",
+        "promoter_dilution_pct",
+        "company_age_years",
+        "lead_manager_hist_pos_rate",
+        "news_sentiment_score",
+        "sector_sentiment_score",
+        "rhp_risk_score"
+      ],
+      "sample_size_total": 180,
+      "sample_size_unseen_test": 78,
+      "quantile_metrics": {
+        "mae_return_pct": 12.82,
+        "interval_coverage_80pct": 59.0
+      },
+      "baseline_comparison": {
+        "baseline_brier": 0.08184317726650545,
+        "winning_brier": 0.0812,
+        "brier_improvement": 0.0006,
+        "baseline_roc_auc": 0.4476861167002012,
+        "winning_roc_auc": 0.5513
+      },
+      "models": {
+        "historical_base_rate": {
+          "sample_size": 78,
+          "brier_score": 0.0818,
+          "log_loss": 0.303,
+          "roc_auc": 0.4477,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9156,
+              "observed_positive_rate": 0.9231
+            },
+            {
+              "predicted_prob_mean": 0.9216,
+              "observed_positive_rate": 0.9231
+            },
+            {
+              "predicted_prob_mean": 0.9219,
+              "observed_positive_rate": 0.8846
+            }
+          ]
+        },
+        "logistic_regression": {
+          "sample_size": 78,
+          "brier_score": 0.0842,
+          "log_loss": 0.3175,
+          "roc_auc": 0.3501,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8777,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9059,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9176,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9307,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9417,
+              "observed_positive_rate": 0.75
+            }
+          ]
+        },
+        "random_forest": {
+          "sample_size": 78,
+          "brier_score": 0.0823,
+          "log_loss": 0.3051,
+          "roc_auc": 0.3863,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8958,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9098,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9132,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9162,
+              "observed_positive_rate": 0.8
+            },
+            {
+              "predicted_prob_mean": 0.926,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        },
+        "xgboost": {
+          "sample_size": 78,
+          "brier_score": 0.0814,
+          "log_loss": 0.2988,
+          "roc_auc": 0.5976,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8958,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9134,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9176,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9214,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9357,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        },
+        "lightgbm": {
+          "sample_size": 78,
+          "brier_score": 0.0816,
+          "log_loss": 0.3023,
+          "roc_auc": 0.5956,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9046,
+              "observed_positive_rate": 0.8125
+            },
+            {
+              "predicted_prob_mean": 0.9083,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9106,
+              "observed_positive_rate": 0.8125
+            },
+            {
+              "predicted_prob_mean": 0.9155,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9408,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        },
+        "catboost": {
+          "sample_size": 78,
+          "brier_score": 0.0812,
+          "log_loss": 0.2986,
+          "roc_auc": 0.5513,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9029,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9082,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.91,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.914,
+              "observed_positive_rate": 0.8
+            },
+            {
+              "predicted_prob_mean": 0.9296,
+              "observed_positive_rate": 1.0
+            }
+          ]
+        },
+        "tree_ensemble": {
+          "sample_size": 78,
+          "brier_score": 0.0813,
+          "log_loss": 0.2992,
+          "roc_auc": 0.5694,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9062,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9105,
+              "observed_positive_rate": 0.8
+            },
+            {
+              "predicted_prob_mean": 0.9135,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9163,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9296,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        }
+      },
+      "yearly_performance": [
+        {
+          "year": "2020",
+          "count": 16,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9172,
+          "brier_score": 0.0071
+        },
+        {
+          "year": "2021",
+          "count": 17,
+          "actual_positive_rate": 0.8824,
+          "mean_pred_prob": 0.9121,
+          "brier_score": 0.1043
+        },
+        {
+          "year": "2022",
+          "count": 24,
+          "actual_positive_rate": 0.875,
+          "mean_pred_prob": 0.9137,
+          "brier_score": 0.1105
+        },
+        {
+          "year": "2023",
+          "count": 21,
+          "actual_positive_rate": 0.9048,
+          "mean_pred_prob": 0.9096,
+          "brier_score": 0.0857
+        }
+      ],
+      "sector_performance": [
+        {
+          "sector": "Chemicals",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.9106
+        },
+        {
+          "sector": "Consumer",
+          "count": 9,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9095
+        },
+        {
+          "sector": "Energy & Infra",
+          "count": 9,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.912
+        },
+        {
+          "sector": "Financial Services",
+          "count": 10,
+          "actual_positive_rate": 0.8,
+          "mean_pred_prob": 0.9119
+        },
+        {
+          "sector": "Healthcare",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.9145
+        },
+        {
+          "sector": "Industrials",
+          "count": 10,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9145
+        },
+        {
+          "sector": "Logistics",
+          "count": 10,
+          "actual_positive_rate": 0.8,
+          "mean_pred_prob": 0.9126
+        },
+        {
+          "sector": "Technology",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.9177
+        }
+      ],
+      "probability_bucket_analysis": [
+        {
+          "bucket": "80-100%",
+          "count": 78,
+          "predicted_avg_pct": 91.3,
+          "actual_positive_pct": 91.0
+        }
+      ],
+      "data_drift": {
+        "drifted_feature_count": 0,
+        "top_drifted_features": []
+      },
+      "historical_records": [
+        {
+          "company_name": "Tapi MedTech Ltd (Sim-180)",
+          "slug": "sim-hist-mainboard-180",
+          "sector": "Industrials",
+          "listing_date": "2023-08-22",
+          "issue_price": 538.0,
+          "actual_listing_open_price": 731.16,
+          "actual_listing_return_pct": 35.9,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 13.73,
+          "predicted_expected_return_pct": 36.76,
+          "predicted_interval_high_pct": 44.55,
+          "prediction_error_pct": -0.86,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra MedTech Ltd (Sim-179)",
+          "slug": "sim-hist-mainboard-179",
+          "sector": "Healthcare",
+          "listing_date": "2023-08-14",
+          "issue_price": 531.0,
+          "actual_listing_open_price": 794.78,
+          "actual_listing_return_pct": 49.68,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 12.49,
+          "predicted_expected_return_pct": 24.82,
+          "predicted_interval_high_pct": 43.59,
+          "prediction_error_pct": 24.86,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi MedTech Ltd (Sim-178)",
+          "slug": "sim-hist-mainboard-178",
+          "sector": "Financial Services",
+          "listing_date": "2023-08-11",
+          "issue_price": 990.0,
+          "actual_listing_open_price": 1368.2,
+          "actual_listing_return_pct": 38.2,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 13.25,
+          "predicted_expected_return_pct": 25.77,
+          "predicted_interval_high_pct": 38.83,
+          "prediction_error_pct": 12.43,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej MedTech Ltd (Sim-177)",
+          "slug": "sim-hist-mainboard-177",
+          "sector": "Technology",
+          "listing_date": "2023-08-02",
+          "issue_price": 992.0,
+          "actual_listing_open_price": 1113.26,
+          "actual_listing_return_pct": 12.22,
+          "predicted_prob_positive_pct": 92.0,
+          "predicted_interval_low_pct": 10.43,
+          "predicted_expected_return_pct": 32.23,
+          "predicted_interval_high_pct": 43.39,
+          "prediction_error_pct": -20.01,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi MedTech Ltd (Sim-176)",
+          "slug": "sim-hist-mainboard-176",
+          "sector": "Logistics",
+          "listing_date": "2023-07-24",
+          "issue_price": 120.0,
+          "actual_listing_open_price": 120.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 11.92,
+          "predicted_expected_return_pct": 19.71,
+          "predicted_interval_high_pct": 43.79,
+          "prediction_error_pct": -19.71,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra MedTech Ltd (Sim-175)",
+          "slug": "sim-hist-mainboard-175",
+          "sector": "Chemicals",
+          "listing_date": "2023-07-20",
+          "issue_price": 1415.0,
+          "actual_listing_open_price": 1880.53,
+          "actual_listing_return_pct": 32.9,
+          "predicted_prob_positive_pct": 91.5,
+          "predicted_interval_low_pct": 6.57,
+          "predicted_expected_return_pct": 29.19,
+          "predicted_interval_high_pct": 45.8,
+          "prediction_error_pct": 3.71,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal MedTech Ltd (Sim-174)",
+          "slug": "sim-hist-mainboard-174",
+          "sector": "Energy & Infra",
+          "listing_date": "2023-07-19",
+          "issue_price": 1225.0,
+          "actual_listing_open_price": 1616.37,
+          "actual_listing_return_pct": 31.95,
+          "predicted_prob_positive_pct": 91.2,
+          "predicted_interval_low_pct": 13.07,
+          "predicted_expected_return_pct": 24.04,
+          "predicted_interval_high_pct": 44.54,
+          "prediction_error_pct": 7.91,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri MedTech Ltd (Sim-173)",
+          "slug": "sim-hist-mainboard-173",
+          "sector": "Consumer",
+          "listing_date": "2023-07-12",
+          "issue_price": 1009.0,
+          "actual_listing_open_price": 1467.96,
+          "actual_listing_return_pct": 45.49,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 12.04,
+          "predicted_expected_return_pct": 30.59,
+          "predicted_interval_high_pct": 43.73,
+          "prediction_error_pct": 14.9,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya MedTech Ltd (Sim-172)",
+          "slug": "sim-hist-mainboard-172",
+          "sector": "Industrials",
+          "listing_date": "2023-07-11",
+          "issue_price": 597.0,
+          "actual_listing_open_price": 811.53,
+          "actual_listing_return_pct": 35.93,
+          "predicted_prob_positive_pct": 91.9,
+          "predicted_interval_low_pct": 5.85,
+          "predicted_expected_return_pct": 10.31,
+          "predicted_interval_high_pct": 40.48,
+          "prediction_error_pct": 25.62,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari MedTech Ltd (Sim-171)",
+          "slug": "sim-hist-mainboard-171",
+          "sector": "Healthcare",
+          "listing_date": "2023-06-23",
+          "issue_price": 208.0,
+          "actual_listing_open_price": 257.29,
+          "actual_listing_return_pct": 23.7,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 11.35,
+          "predicted_expected_return_pct": 16.01,
+          "predicted_interval_high_pct": 41.66,
+          "prediction_error_pct": 7.69,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura MedTech Ltd (Sim-170)",
+          "slug": "sim-hist-mainboard-170",
+          "sector": "Financial Services",
+          "listing_date": "2023-06-14",
+          "issue_price": 1414.0,
+          "actual_listing_open_price": 1400.97,
+          "actual_listing_return_pct": -0.92,
+          "predicted_prob_positive_pct": 90.6,
+          "predicted_interval_low_pct": 14.74,
+          "predicted_expected_return_pct": 33.88,
+          "predicted_interval_high_pct": 44.34,
+          "prediction_error_pct": -34.8,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga MedTech Ltd (Sim-169)",
+          "slug": "sim-hist-mainboard-169",
+          "sector": "Technology",
+          "listing_date": "2023-05-30",
+          "issue_price": 410.0,
+          "actual_listing_open_price": 594.66,
+          "actual_listing_return_pct": 45.04,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 12.97,
+          "predicted_expected_return_pct": 32.86,
+          "predicted_interval_high_pct": 42.99,
+          "prediction_error_pct": 12.18,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli MedTech Ltd (Sim-168)",
+          "slug": "sim-hist-mainboard-168",
+          "sector": "Logistics",
+          "listing_date": "2023-05-19",
+          "issue_price": 267.0,
+          "actual_listing_open_price": 330.59,
+          "actual_listing_return_pct": 23.82,
+          "predicted_prob_positive_pct": 94.0,
+          "predicted_interval_low_pct": 2.61,
+          "predicted_expected_return_pct": 21.43,
+          "predicted_interval_high_pct": 39.78,
+          "prediction_error_pct": 2.39,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan MedTech Ltd (Sim-167)",
+          "slug": "sim-hist-mainboard-167",
+          "sector": "Chemicals",
+          "listing_date": "2023-05-16",
+          "issue_price": 655.0,
+          "actual_listing_open_price": 786.9,
+          "actual_listing_return_pct": 20.14,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 13.99,
+          "predicted_expected_return_pct": 33.01,
+          "predicted_interval_high_pct": 38.65,
+          "prediction_error_pct": -12.87,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan MedTech Ltd (Sim-166)",
+          "slug": "sim-hist-mainboard-166",
+          "sector": "Energy & Infra",
+          "listing_date": "2023-05-03",
+          "issue_price": 943.0,
+          "actual_listing_open_price": 1306.23,
+          "actual_listing_return_pct": 38.52,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 13.84,
+          "predicted_expected_return_pct": 28.31,
+          "predicted_interval_high_pct": 43.37,
+          "prediction_error_pct": 10.21,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus MedTech Ltd (Sim-165)",
+          "slug": "sim-hist-mainboard-165",
+          "sector": "Consumer",
+          "listing_date": "2023-04-28",
+          "issue_price": 114.0,
+          "actual_listing_open_price": 156.08,
+          "actual_listing_return_pct": 36.91,
+          "predicted_prob_positive_pct": 90.2,
+          "predicted_interval_low_pct": 13.8,
+          "predicted_expected_return_pct": 36.03,
+          "predicted_interval_high_pct": 46.11,
+          "prediction_error_pct": 0.88,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri MedTech Ltd (Sim-164)",
+          "slug": "sim-hist-mainboard-164",
+          "sector": "Industrials",
+          "listing_date": "2023-04-21",
+          "issue_price": 692.0,
+          "actual_listing_open_price": 854.62,
+          "actual_listing_return_pct": 23.5,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 8.17,
+          "predicted_expected_return_pct": 19.61,
+          "predicted_interval_high_pct": 39.44,
+          "prediction_error_pct": 3.89,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega MedTech Ltd (Sim-163)",
+          "slug": "sim-hist-mainboard-163",
+          "sector": "Healthcare",
+          "listing_date": "2023-02-27",
+          "issue_price": 135.0,
+          "actual_listing_open_price": 160.1,
+          "actual_listing_return_pct": 18.59,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 11.24,
+          "predicted_expected_return_pct": 24.72,
+          "predicted_interval_high_pct": 41.02,
+          "prediction_error_pct": -6.13,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri MedTech Ltd (Sim-162)",
+          "slug": "sim-hist-mainboard-162",
+          "sector": "Financial Services",
+          "listing_date": "2023-02-22",
+          "issue_price": 552.0,
+          "actual_listing_open_price": 864.37,
+          "actual_listing_return_pct": 56.59,
+          "predicted_prob_positive_pct": 89.8,
+          "predicted_interval_low_pct": 9.25,
+          "predicted_expected_return_pct": 27.94,
+          "predicted_interval_high_pct": 44.89,
+          "prediction_error_pct": 28.65,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada MedTech Ltd (Sim-161)",
+          "slug": "sim-hist-mainboard-161",
+          "sector": "Technology",
+          "listing_date": "2023-01-27",
+          "issue_price": 828.0,
+          "actual_listing_open_price": 988.32,
+          "actual_listing_return_pct": 19.36,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 11.57,
+          "predicted_expected_return_pct": 25.91,
+          "predicted_interval_high_pct": 43.9,
+          "prediction_error_pct": -6.55,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tapi FinServe Ltd (Sim-160)",
+          "slug": "sim-hist-mainboard-160",
+          "sector": "Logistics",
+          "listing_date": "2023-01-22",
+          "issue_price": 783.0,
+          "actual_listing_open_price": 1137.65,
+          "actual_listing_return_pct": 45.29,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 14.54,
+          "predicted_expected_return_pct": 41.98,
+          "predicted_interval_high_pct": 44.51,
+          "prediction_error_pct": 3.31,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra FinServe Ltd (Sim-159)",
+          "slug": "sim-hist-mainboard-159",
+          "sector": "Chemicals",
+          "listing_date": "2022-11-30",
+          "issue_price": 400.0,
+          "actual_listing_open_price": 491.84,
+          "actual_listing_return_pct": 22.96,
+          "predicted_prob_positive_pct": 92.2,
+          "predicted_interval_low_pct": 9.4,
+          "predicted_expected_return_pct": 22.9,
+          "predicted_interval_high_pct": 35.27,
+          "prediction_error_pct": 0.06,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi FinServe Ltd (Sim-158)",
+          "slug": "sim-hist-mainboard-158",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-11-10",
+          "issue_price": 1036.0,
+          "actual_listing_open_price": 1668.31,
+          "actual_listing_return_pct": 61.03,
+          "predicted_prob_positive_pct": 90.4,
+          "predicted_interval_low_pct": 14.42,
+          "predicted_expected_return_pct": 29.11,
+          "predicted_interval_high_pct": 42.35,
+          "prediction_error_pct": 31.92,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej FinServe Ltd (Sim-157)",
+          "slug": "sim-hist-mainboard-157",
+          "sector": "Consumer",
+          "listing_date": "2022-11-09",
+          "issue_price": 643.0,
+          "actual_listing_open_price": 848.08,
+          "actual_listing_return_pct": 31.89,
+          "predicted_prob_positive_pct": 90.8,
+          "predicted_interval_low_pct": 10.38,
+          "predicted_expected_return_pct": 30.07,
+          "predicted_interval_high_pct": 43.46,
+          "prediction_error_pct": 1.82,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi FinServe Ltd (Sim-156)",
+          "slug": "sim-hist-mainboard-156",
+          "sector": "Industrials",
+          "listing_date": "2022-11-08",
+          "issue_price": 499.0,
+          "actual_listing_open_price": 580.41,
+          "actual_listing_return_pct": 16.31,
+          "predicted_prob_positive_pct": 92.1,
+          "predicted_interval_low_pct": 9.31,
+          "predicted_expected_return_pct": 21.7,
+          "predicted_interval_high_pct": 42.05,
+          "prediction_error_pct": -5.39,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra FinServe Ltd (Sim-155)",
+          "slug": "sim-hist-mainboard-155",
+          "sector": "Healthcare",
+          "listing_date": "2022-09-22",
+          "issue_price": 1092.0,
+          "actual_listing_open_price": 1155.5,
+          "actual_listing_return_pct": 5.82,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 9.9,
+          "predicted_expected_return_pct": 16.64,
+          "predicted_interval_high_pct": 31.6,
+          "prediction_error_pct": -10.82,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal FinServe Ltd (Sim-154)",
+          "slug": "sim-hist-mainboard-154",
+          "sector": "Financial Services",
+          "listing_date": "2022-09-04",
+          "issue_price": 1086.0,
+          "actual_listing_open_price": 1088.22,
+          "actual_listing_return_pct": 0.2,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 13.24,
+          "predicted_expected_return_pct": 32.91,
+          "predicted_interval_high_pct": 43.92,
+          "prediction_error_pct": -32.71,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri FinServe Ltd (Sim-153)",
+          "slug": "sim-hist-mainboard-153",
+          "sector": "Technology",
+          "listing_date": "2022-09-03",
+          "issue_price": 1094.0,
+          "actual_listing_open_price": 1514.68,
+          "actual_listing_return_pct": 38.45,
+          "predicted_prob_positive_pct": 94.5,
+          "predicted_interval_low_pct": 12.99,
+          "predicted_expected_return_pct": 22.05,
+          "predicted_interval_high_pct": 46.86,
+          "prediction_error_pct": 16.4,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya FinServe Ltd (Sim-152)",
+          "slug": "sim-hist-mainboard-152",
+          "sector": "Logistics",
+          "listing_date": "2022-09-01",
+          "issue_price": 1138.0,
+          "actual_listing_open_price": 1411.93,
+          "actual_listing_return_pct": 24.07,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 15.61,
+          "predicted_expected_return_pct": 32.74,
+          "predicted_interval_high_pct": 43.87,
+          "prediction_error_pct": -8.67,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari FinServe Ltd (Sim-151)",
+          "slug": "sim-hist-mainboard-151",
+          "sector": "Chemicals",
+          "listing_date": "2022-08-22",
+          "issue_price": 517.0,
+          "actual_listing_open_price": 667.97,
+          "actual_listing_return_pct": 29.2,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 16.72,
+          "predicted_expected_return_pct": 36.31,
+          "predicted_interval_high_pct": 46.66,
+          "prediction_error_pct": -7.11,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura FinServe Ltd (Sim-150)",
+          "slug": "sim-hist-mainboard-150",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-08-20",
+          "issue_price": 529.0,
+          "actual_listing_open_price": 582.38,
+          "actual_listing_return_pct": 10.09,
+          "predicted_prob_positive_pct": 91.2,
+          "predicted_interval_low_pct": 16.04,
+          "predicted_expected_return_pct": 18.2,
+          "predicted_interval_high_pct": 38.89,
+          "prediction_error_pct": -8.11,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga FinServe Ltd (Sim-149)",
+          "slug": "sim-hist-mainboard-149",
+          "sector": "Consumer",
+          "listing_date": "2022-08-18",
+          "issue_price": 360.0,
+          "actual_listing_open_price": 460.47,
+          "actual_listing_return_pct": 27.91,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 14.71,
+          "predicted_expected_return_pct": 40.12,
+          "predicted_interval_high_pct": 42.14,
+          "prediction_error_pct": -12.21,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli FinServe Ltd (Sim-148)",
+          "slug": "sim-hist-mainboard-148",
+          "sector": "Industrials",
+          "listing_date": "2022-07-10",
+          "issue_price": 834.0,
+          "actual_listing_open_price": 863.89,
+          "actual_listing_return_pct": 3.58,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 19.71,
+          "predicted_expected_return_pct": 23.42,
+          "predicted_interval_high_pct": 42.97,
+          "prediction_error_pct": -19.84,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan FinServe Ltd (Sim-147)",
+          "slug": "sim-hist-mainboard-147",
+          "sector": "Healthcare",
+          "listing_date": "2022-06-29",
+          "issue_price": 1447.0,
+          "actual_listing_open_price": 1871.56,
+          "actual_listing_return_pct": 29.34,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 13.81,
+          "predicted_expected_return_pct": 24.83,
+          "predicted_interval_high_pct": 41.81,
+          "prediction_error_pct": 4.51,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan FinServe Ltd (Sim-146)",
+          "slug": "sim-hist-mainboard-146",
+          "sector": "Financial Services",
+          "listing_date": "2022-06-26",
+          "issue_price": 1390.0,
+          "actual_listing_open_price": 1395.22,
+          "actual_listing_return_pct": 0.38,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 19.75,
+          "predicted_expected_return_pct": 26.53,
+          "predicted_interval_high_pct": 41.47,
+          "prediction_error_pct": -26.15,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus FinServe Ltd (Sim-145)",
+          "slug": "sim-hist-mainboard-145",
+          "sector": "Technology",
+          "listing_date": "2022-06-24",
+          "issue_price": 405.0,
+          "actual_listing_open_price": 405.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 14.16,
+          "predicted_expected_return_pct": 20.68,
+          "predicted_interval_high_pct": 42.48,
+          "prediction_error_pct": -20.68,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri FinServe Ltd (Sim-144)",
+          "slug": "sim-hist-mainboard-144",
+          "sector": "Logistics",
+          "listing_date": "2022-06-06",
+          "issue_price": 1134.0,
+          "actual_listing_open_price": 1621.22,
+          "actual_listing_return_pct": 42.96,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 16.37,
+          "predicted_expected_return_pct": 40.69,
+          "predicted_interval_high_pct": 48.92,
+          "prediction_error_pct": 2.27,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega FinServe Ltd (Sim-143)",
+          "slug": "sim-hist-mainboard-143",
+          "sector": "Chemicals",
+          "listing_date": "2022-05-05",
+          "issue_price": 1053.0,
+          "actual_listing_open_price": 1357.34,
+          "actual_listing_return_pct": 28.9,
+          "predicted_prob_positive_pct": 90.8,
+          "predicted_interval_low_pct": 17.34,
+          "predicted_expected_return_pct": 33.7,
+          "predicted_interval_high_pct": 42.42,
+          "prediction_error_pct": -4.8,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri FinServe Ltd (Sim-142)",
+          "slug": "sim-hist-mainboard-142",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-04-29",
+          "issue_price": 672.0,
+          "actual_listing_open_price": 831.84,
+          "actual_listing_return_pct": 23.79,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 15.23,
+          "predicted_expected_return_pct": 39.76,
+          "predicted_interval_high_pct": 46.91,
+          "prediction_error_pct": -15.97,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada FinServe Ltd (Sim-141)",
+          "slug": "sim-hist-mainboard-141",
+          "sector": "Consumer",
+          "listing_date": "2022-04-15",
+          "issue_price": 1309.0,
+          "actual_listing_open_price": 1773.78,
+          "actual_listing_return_pct": 35.51,
+          "predicted_prob_positive_pct": 92.6,
+          "predicted_interval_low_pct": 13.94,
+          "predicted_expected_return_pct": 24.83,
+          "predicted_interval_high_pct": 42.94,
+          "prediction_error_pct": 10.68,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tapi Components Ltd (Sim-140)",
+          "slug": "sim-hist-mainboard-140",
+          "sector": "Industrials",
+          "listing_date": "2022-04-13",
+          "issue_price": 538.0,
+          "actual_listing_open_price": 632.65,
+          "actual_listing_return_pct": 17.59,
+          "predicted_prob_positive_pct": 92.6,
+          "predicted_interval_low_pct": 10.35,
+          "predicted_expected_return_pct": 27.92,
+          "predicted_interval_high_pct": 40.74,
+          "prediction_error_pct": -10.33,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra Components Ltd (Sim-139)",
+          "slug": "sim-hist-mainboard-139",
+          "sector": "Healthcare",
+          "listing_date": "2022-04-03",
+          "issue_price": 224.0,
+          "actual_listing_open_price": 224.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.2,
+          "predicted_interval_low_pct": 18.24,
+          "predicted_expected_return_pct": 29.5,
+          "predicted_interval_high_pct": 48.34,
+          "prediction_error_pct": -29.5,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi Components Ltd (Sim-138)",
+          "slug": "sim-hist-mainboard-138",
+          "sector": "Financial Services",
+          "listing_date": "2022-03-05",
+          "issue_price": 560.0,
+          "actual_listing_open_price": 882.53,
+          "actual_listing_return_pct": 57.59,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 19.31,
+          "predicted_expected_return_pct": 37.78,
+          "predicted_interval_high_pct": 47.56,
+          "prediction_error_pct": 19.81,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej Components Ltd (Sim-137)",
+          "slug": "sim-hist-mainboard-137",
+          "sector": "Technology",
+          "listing_date": "2022-03-04",
+          "issue_price": 517.0,
+          "actual_listing_open_price": 642.81,
+          "actual_listing_return_pct": 24.33,
+          "predicted_prob_positive_pct": 91.4,
+          "predicted_interval_low_pct": 13.46,
+          "predicted_expected_return_pct": 36.33,
+          "predicted_interval_high_pct": 49.71,
+          "prediction_error_pct": -12.0,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi Components Ltd (Sim-136)",
+          "slug": "sim-hist-mainboard-136",
+          "sector": "Logistics",
+          "listing_date": "2022-01-21",
+          "issue_price": 250.0,
+          "actual_listing_open_price": 250.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 16.58,
+          "predicted_expected_return_pct": 22.3,
+          "predicted_interval_high_pct": 42.56,
+          "prediction_error_pct": -22.3,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra Components Ltd (Sim-135)",
+          "slug": "sim-hist-mainboard-135",
+          "sector": "Chemicals",
+          "listing_date": "2021-12-24",
+          "issue_price": 312.0,
+          "actual_listing_open_price": 338.08,
+          "actual_listing_return_pct": 8.36,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 14.32,
+          "predicted_expected_return_pct": 26.87,
+          "predicted_interval_high_pct": 44.97,
+          "prediction_error_pct": -18.51,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal Components Ltd (Sim-134)",
+          "slug": "sim-hist-mainboard-134",
+          "sector": "Energy & Infra",
+          "listing_date": "2021-12-16",
+          "issue_price": 150.0,
+          "actual_listing_open_price": 206.7,
+          "actual_listing_return_pct": 37.8,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 20.67,
+          "predicted_expected_return_pct": 42.52,
+          "predicted_interval_high_pct": 48.55,
+          "prediction_error_pct": -4.72,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri Components Ltd (Sim-133)",
+          "slug": "sim-hist-mainboard-133",
+          "sector": "Consumer",
+          "listing_date": "2021-12-04",
+          "issue_price": 1076.0,
+          "actual_listing_open_price": 1374.64,
+          "actual_listing_return_pct": 27.75,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 16.13,
+          "predicted_expected_return_pct": 28.12,
+          "predicted_interval_high_pct": 51.86,
+          "prediction_error_pct": -0.37,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya Components Ltd (Sim-132)",
+          "slug": "sim-hist-mainboard-132",
+          "sector": "Industrials",
+          "listing_date": "2021-11-28",
+          "issue_price": 382.0,
+          "actual_listing_open_price": 426.14,
+          "actual_listing_return_pct": 11.55,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 14.29,
+          "predicted_expected_return_pct": 27.86,
+          "predicted_interval_high_pct": 41.97,
+          "prediction_error_pct": -16.31,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari Components Ltd (Sim-131)",
+          "slug": "sim-hist-mainboard-131",
+          "sector": "Healthcare",
+          "listing_date": "2021-11-26",
+          "issue_price": 800.0,
+          "actual_listing_open_price": 1010.86,
+          "actual_listing_return_pct": 26.36,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 23.03,
+          "predicted_expected_return_pct": 37.5,
+          "predicted_interval_high_pct": 49.02,
+          "prediction_error_pct": -11.14,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura Components Ltd (Sim-130)",
+          "slug": "sim-hist-mainboard-130",
+          "sector": "Financial Services",
+          "listing_date": "2021-08-28",
+          "issue_price": 568.0,
+          "actual_listing_open_price": 777.33,
+          "actual_listing_return_pct": 36.85,
+          "predicted_prob_positive_pct": 91.8,
+          "predicted_interval_low_pct": 13.79,
+          "predicted_expected_return_pct": 41.6,
+          "predicted_interval_high_pct": 48.77,
+          "prediction_error_pct": -4.75,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga Components Ltd (Sim-129)",
+          "slug": "sim-hist-mainboard-129",
+          "sector": "Technology",
+          "listing_date": "2021-08-11",
+          "issue_price": 169.0,
+          "actual_listing_open_price": 176.78,
+          "actual_listing_return_pct": 4.6,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 14.48,
+          "predicted_expected_return_pct": 20.5,
+          "predicted_interval_high_pct": 41.8,
+          "prediction_error_pct": -15.9,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli Components Ltd (Sim-128)",
+          "slug": "sim-hist-mainboard-128",
+          "sector": "Logistics",
+          "listing_date": "2021-04-21",
+          "issue_price": 818.0,
+          "actual_listing_open_price": 1181.25,
+          "actual_listing_return_pct": 44.41,
+          "predicted_prob_positive_pct": 90.1,
+          "predicted_interval_low_pct": 14.71,
+          "predicted_expected_return_pct": 33.75,
+          "predicted_interval_high_pct": 43.52,
+          "prediction_error_pct": 10.66,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan Components Ltd (Sim-127)",
+          "slug": "sim-hist-mainboard-127",
+          "sector": "Chemicals",
+          "listing_date": "2021-03-28",
+          "issue_price": 979.0,
+          "actual_listing_open_price": 1337.64,
+          "actual_listing_return_pct": 36.63,
+          "predicted_prob_positive_pct": 91.5,
+          "predicted_interval_low_pct": 14.71,
+          "predicted_expected_return_pct": 25.18,
+          "predicted_interval_high_pct": 51.68,
+          "prediction_error_pct": 11.45,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan Components Ltd (Sim-126)",
+          "slug": "sim-hist-mainboard-126",
+          "sector": "Energy & Infra",
+          "listing_date": "2021-03-15",
+          "issue_price": 274.0,
+          "actual_listing_open_price": 317.94,
+          "actual_listing_return_pct": 16.04,
+          "predicted_prob_positive_pct": 93.9,
+          "predicted_interval_low_pct": 8.45,
+          "predicted_expected_return_pct": 23.7,
+          "predicted_interval_high_pct": 59.89,
+          "prediction_error_pct": -7.66,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus Components Ltd (Sim-125)",
+          "slug": "sim-hist-mainboard-125",
+          "sector": "Consumer",
+          "listing_date": "2021-03-14",
+          "issue_price": 1340.0,
+          "actual_listing_open_price": 1790.94,
+          "actual_listing_return_pct": 33.65,
+          "predicted_prob_positive_pct": 91.7,
+          "predicted_interval_low_pct": 14.31,
+          "predicted_expected_return_pct": 29.9,
+          "predicted_interval_high_pct": 45.38,
+          "prediction_error_pct": 3.75,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri Components Ltd (Sim-124)",
+          "slug": "sim-hist-mainboard-124",
+          "sector": "Industrials",
+          "listing_date": "2021-03-11",
+          "issue_price": 1381.0,
+          "actual_listing_open_price": 1997.13,
+          "actual_listing_return_pct": 44.61,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 14.7,
+          "predicted_expected_return_pct": 31.72,
+          "predicted_interval_high_pct": 43.81,
+          "prediction_error_pct": 12.89,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega Components Ltd (Sim-123)",
+          "slug": "sim-hist-mainboard-123",
+          "sector": "Healthcare",
+          "listing_date": "2021-02-18",
+          "issue_price": 617.0,
+          "actual_listing_open_price": 695.66,
+          "actual_listing_return_pct": 12.75,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 11.73,
+          "predicted_expected_return_pct": 33.53,
+          "predicted_interval_high_pct": 40.86,
+          "prediction_error_pct": -20.78,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri Components Ltd (Sim-122)",
+          "slug": "sim-hist-mainboard-122",
+          "sector": "Financial Services",
+          "listing_date": "2021-02-10",
+          "issue_price": 1107.0,
+          "actual_listing_open_price": 1107.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 10.8,
+          "predicted_expected_return_pct": 31.12,
+          "predicted_interval_high_pct": 47.22,
+          "prediction_error_pct": -31.12,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada Components Ltd (Sim-121)",
+          "slug": "sim-hist-mainboard-121",
+          "sector": "Technology",
+          "listing_date": "2021-02-04",
+          "issue_price": 742.0,
+          "actual_listing_open_price": 1112.51,
+          "actual_listing_return_pct": 49.93,
+          "predicted_prob_positive_pct": 92.0,
+          "predicted_interval_low_pct": 13.9,
+          "predicted_expected_return_pct": 36.04,
+          "predicted_interval_high_pct": 43.86,
+          "prediction_error_pct": 13.89,
+          "evaluation_type": "chronological_backtest"
+        }
+      ]
+    },
+    "day_1_eod": {
+      "winning_model": "catboost",
+      "ensemble_adopted": false,
+      "active_features": [
+        "revenue_cagr_3y_pct",
+        "pat_growth_pct",
+        "ebitda_margin_pct",
+        "debt_to_equity",
+        "roe_pct",
+        "roce_pct",
+        "eps_growth_pct",
+        "ocf_to_pat_ratio",
+        "ipo_pe_ratio",
+        "peer_median_pe",
+        "relative_pe_discount",
+        "is_loss_making",
+        "pb_ratio",
+        "ev_ebitda",
+        "log_qib_x",
+        "nifty_5d_return_pct",
+        "nifty_10d_return_pct",
+        "nifty_30d_return_pct",
+        "india_vix",
+        "sector_30d_return_pct",
+        "market_breadth_adv_dec",
+        "recent_ipo_avg_gain_pct",
+        "log_issue_size_cr",
+        "fresh_issue_pct",
+        "ofs_pct",
+        "promoter_dilution_pct",
+        "company_age_years",
+        "lead_manager_hist_pos_rate",
+        "news_sentiment_score",
+        "sector_sentiment_score",
+        "rhp_risk_score"
+      ],
+      "sample_size_total": 180,
+      "sample_size_unseen_test": 78,
+      "quantile_metrics": {
+        "mae_return_pct": 11.56,
+        "interval_coverage_80pct": 62.8
+      },
+      "baseline_comparison": {
+        "baseline_brier": 0.08184317726650545,
+        "winning_brier": 0.0809,
+        "brier_improvement": 0.0009,
+        "baseline_roc_auc": 0.4476861167002012,
+        "winning_roc_auc": 0.5996
+      },
+      "models": {
+        "historical_base_rate": {
+          "sample_size": 78,
+          "brier_score": 0.0818,
+          "log_loss": 0.303,
+          "roc_auc": 0.4477,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9156,
+              "observed_positive_rate": 0.9231
+            },
+            {
+              "predicted_prob_mean": 0.9216,
+              "observed_positive_rate": 0.9231
+            },
+            {
+              "predicted_prob_mean": 0.9219,
+              "observed_positive_rate": 0.8846
+            }
+          ]
+        },
+        "logistic_regression": {
+          "sample_size": 78,
+          "brier_score": 0.0847,
+          "log_loss": 0.3214,
+          "roc_auc": 0.336,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8734,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9062,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9191,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9298,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9401,
+              "observed_positive_rate": 0.8125
+            }
+          ]
+        },
+        "random_forest": {
+          "sample_size": 78,
+          "brier_score": 0.0828,
+          "log_loss": 0.3086,
+          "roc_auc": 0.34,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8978,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9086,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9143,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9196,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.93,
+              "observed_positive_rate": 0.875
+            }
+          ]
+        },
+        "xgboost": {
+          "sample_size": 78,
+          "brier_score": 0.0822,
+          "log_loss": 0.3027,
+          "roc_auc": 0.5573,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8889,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9135,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9178,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9233,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9376,
+              "observed_positive_rate": 1.0
+            }
+          ]
+        },
+        "lightgbm": {
+          "sample_size": 78,
+          "brier_score": 0.0822,
+          "log_loss": 0.3063,
+          "roc_auc": 0.5091,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9028,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9092,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9109,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9126,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9346,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        },
+        "catboost": {
+          "sample_size": 78,
+          "brier_score": 0.0809,
+          "log_loss": 0.2958,
+          "roc_auc": 0.5996,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8971,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.909,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.912,
+              "observed_positive_rate": 0.8125
+            },
+            {
+              "predicted_prob_mean": 0.9161,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9392,
+              "observed_positive_rate": 1.0
+            }
+          ]
+        },
+        "tree_ensemble": {
+          "sample_size": 78,
+          "brier_score": 0.0816,
+          "log_loss": 0.3009,
+          "roc_auc": 0.5372,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9024,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9109,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9139,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9162,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9314,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        }
+      },
+      "yearly_performance": [
+        {
+          "year": "2020",
+          "count": 16,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9204,
+          "brier_score": 0.0069
+        },
+        {
+          "year": "2021",
+          "count": 17,
+          "actual_positive_rate": 0.8824,
+          "mean_pred_prob": 0.9155,
+          "brier_score": 0.1035
+        },
+        {
+          "year": "2022",
+          "count": 24,
+          "actual_positive_rate": 0.875,
+          "mean_pred_prob": 0.9137,
+          "brier_score": 0.111
+        },
+        {
+          "year": "2023",
+          "count": 21,
+          "actual_positive_rate": 0.9048,
+          "mean_pred_prob": 0.9109,
+          "brier_score": 0.0846
+        }
+      ],
+      "sector_performance": [
+        {
+          "sector": "Chemicals",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.9111
+        },
+        {
+          "sector": "Consumer",
+          "count": 9,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9087
+        },
+        {
+          "sector": "Energy & Infra",
+          "count": 9,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9137
+        },
+        {
+          "sector": "Financial Services",
+          "count": 10,
+          "actual_positive_rate": 0.8,
+          "mean_pred_prob": 0.9152
+        },
+        {
+          "sector": "Healthcare",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.9165
+        },
+        {
+          "sector": "Industrials",
+          "count": 10,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9212
+        },
+        {
+          "sector": "Logistics",
+          "count": 10,
+          "actual_positive_rate": 0.8,
+          "mean_pred_prob": 0.9097
+        },
+        {
+          "sector": "Technology",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.921
+        }
+      ],
+      "probability_bucket_analysis": [
+        {
+          "bucket": "80-100%",
+          "count": 78,
+          "predicted_avg_pct": 91.5,
+          "actual_positive_pct": 91.0
+        }
+      ],
+      "data_drift": {
+        "drifted_feature_count": 0,
+        "top_drifted_features": []
+      },
+      "historical_records": [
+        {
+          "company_name": "Tapi MedTech Ltd (Sim-180)",
+          "slug": "sim-hist-mainboard-180",
+          "sector": "Industrials",
+          "listing_date": "2023-08-22",
+          "issue_price": 538.0,
+          "actual_listing_open_price": 731.16,
+          "actual_listing_return_pct": 35.9,
+          "predicted_prob_positive_pct": 92.0,
+          "predicted_interval_low_pct": 7.01,
+          "predicted_expected_return_pct": 33.93,
+          "predicted_interval_high_pct": 43.69,
+          "prediction_error_pct": 1.97,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra MedTech Ltd (Sim-179)",
+          "slug": "sim-hist-mainboard-179",
+          "sector": "Healthcare",
+          "listing_date": "2023-08-14",
+          "issue_price": 531.0,
+          "actual_listing_open_price": 794.78,
+          "actual_listing_return_pct": 49.68,
+          "predicted_prob_positive_pct": 89.6,
+          "predicted_interval_low_pct": 11.97,
+          "predicted_expected_return_pct": 32.69,
+          "predicted_interval_high_pct": 43.93,
+          "prediction_error_pct": 16.99,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi MedTech Ltd (Sim-178)",
+          "slug": "sim-hist-mainboard-178",
+          "sector": "Financial Services",
+          "listing_date": "2023-08-11",
+          "issue_price": 990.0,
+          "actual_listing_open_price": 1368.2,
+          "actual_listing_return_pct": 38.2,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 13.14,
+          "predicted_expected_return_pct": 23.29,
+          "predicted_interval_high_pct": 39.1,
+          "prediction_error_pct": 14.91,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej MedTech Ltd (Sim-177)",
+          "slug": "sim-hist-mainboard-177",
+          "sector": "Technology",
+          "listing_date": "2023-08-02",
+          "issue_price": 992.0,
+          "actual_listing_open_price": 1113.26,
+          "actual_listing_return_pct": 12.22,
+          "predicted_prob_positive_pct": 91.7,
+          "predicted_interval_low_pct": 2.68,
+          "predicted_expected_return_pct": 16.31,
+          "predicted_interval_high_pct": 44.96,
+          "prediction_error_pct": -4.09,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi MedTech Ltd (Sim-176)",
+          "slug": "sim-hist-mainboard-176",
+          "sector": "Logistics",
+          "listing_date": "2023-07-24",
+          "issue_price": 120.0,
+          "actual_listing_open_price": 120.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 90.6,
+          "predicted_interval_low_pct": 7.68,
+          "predicted_expected_return_pct": 29.63,
+          "predicted_interval_high_pct": 44.36,
+          "prediction_error_pct": -29.63,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra MedTech Ltd (Sim-175)",
+          "slug": "sim-hist-mainboard-175",
+          "sector": "Chemicals",
+          "listing_date": "2023-07-20",
+          "issue_price": 1415.0,
+          "actual_listing_open_price": 1880.53,
+          "actual_listing_return_pct": 32.9,
+          "predicted_prob_positive_pct": 92.6,
+          "predicted_interval_low_pct": 2.27,
+          "predicted_expected_return_pct": 27.95,
+          "predicted_interval_high_pct": 44.89,
+          "prediction_error_pct": 4.95,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal MedTech Ltd (Sim-174)",
+          "slug": "sim-hist-mainboard-174",
+          "sector": "Energy & Infra",
+          "listing_date": "2023-07-19",
+          "issue_price": 1225.0,
+          "actual_listing_open_price": 1616.37,
+          "actual_listing_return_pct": 31.95,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 14.37,
+          "predicted_expected_return_pct": 28.28,
+          "predicted_interval_high_pct": 41.75,
+          "prediction_error_pct": 3.67,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri MedTech Ltd (Sim-173)",
+          "slug": "sim-hist-mainboard-173",
+          "sector": "Consumer",
+          "listing_date": "2023-07-12",
+          "issue_price": 1009.0,
+          "actual_listing_open_price": 1467.96,
+          "actual_listing_return_pct": 45.49,
+          "predicted_prob_positive_pct": 90.2,
+          "predicted_interval_low_pct": 11.81,
+          "predicted_expected_return_pct": 33.4,
+          "predicted_interval_high_pct": 45.32,
+          "prediction_error_pct": 12.09,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya MedTech Ltd (Sim-172)",
+          "slug": "sim-hist-mainboard-172",
+          "sector": "Industrials",
+          "listing_date": "2023-07-11",
+          "issue_price": 597.0,
+          "actual_listing_open_price": 811.53,
+          "actual_listing_return_pct": 35.93,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 9.08,
+          "predicted_expected_return_pct": 17.8,
+          "predicted_interval_high_pct": 39.34,
+          "prediction_error_pct": 18.13,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari MedTech Ltd (Sim-171)",
+          "slug": "sim-hist-mainboard-171",
+          "sector": "Healthcare",
+          "listing_date": "2023-06-23",
+          "issue_price": 208.0,
+          "actual_listing_open_price": 257.29,
+          "actual_listing_return_pct": 23.7,
+          "predicted_prob_positive_pct": 91.6,
+          "predicted_interval_low_pct": 8.22,
+          "predicted_expected_return_pct": 23.42,
+          "predicted_interval_high_pct": 43.64,
+          "prediction_error_pct": 0.28,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura MedTech Ltd (Sim-170)",
+          "slug": "sim-hist-mainboard-170",
+          "sector": "Financial Services",
+          "listing_date": "2023-06-14",
+          "issue_price": 1414.0,
+          "actual_listing_open_price": 1400.97,
+          "actual_listing_return_pct": -0.92,
+          "predicted_prob_positive_pct": 89.8,
+          "predicted_interval_low_pct": 9.03,
+          "predicted_expected_return_pct": 26.06,
+          "predicted_interval_high_pct": 43.3,
+          "prediction_error_pct": -26.98,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga MedTech Ltd (Sim-169)",
+          "slug": "sim-hist-mainboard-169",
+          "sector": "Technology",
+          "listing_date": "2023-05-30",
+          "issue_price": 410.0,
+          "actual_listing_open_price": 594.66,
+          "actual_listing_return_pct": 45.04,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 11.97,
+          "predicted_expected_return_pct": 37.28,
+          "predicted_interval_high_pct": 43.39,
+          "prediction_error_pct": 7.76,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli MedTech Ltd (Sim-168)",
+          "slug": "sim-hist-mainboard-168",
+          "sector": "Logistics",
+          "listing_date": "2023-05-19",
+          "issue_price": 267.0,
+          "actual_listing_open_price": 330.59,
+          "actual_listing_return_pct": 23.82,
+          "predicted_prob_positive_pct": 93.9,
+          "predicted_interval_low_pct": 6.03,
+          "predicted_expected_return_pct": 23.85,
+          "predicted_interval_high_pct": 38.55,
+          "prediction_error_pct": -0.03,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan MedTech Ltd (Sim-167)",
+          "slug": "sim-hist-mainboard-167",
+          "sector": "Chemicals",
+          "listing_date": "2023-05-16",
+          "issue_price": 655.0,
+          "actual_listing_open_price": 786.9,
+          "actual_listing_return_pct": 20.14,
+          "predicted_prob_positive_pct": 90.1,
+          "predicted_interval_low_pct": 14.12,
+          "predicted_expected_return_pct": 30.04,
+          "predicted_interval_high_pct": 38.39,
+          "prediction_error_pct": -9.9,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan MedTech Ltd (Sim-166)",
+          "slug": "sim-hist-mainboard-166",
+          "sector": "Energy & Infra",
+          "listing_date": "2023-05-03",
+          "issue_price": 943.0,
+          "actual_listing_open_price": 1306.23,
+          "actual_listing_return_pct": 38.52,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 7.16,
+          "predicted_expected_return_pct": 20.7,
+          "predicted_interval_high_pct": 40.32,
+          "prediction_error_pct": 17.82,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus MedTech Ltd (Sim-165)",
+          "slug": "sim-hist-mainboard-165",
+          "sector": "Consumer",
+          "listing_date": "2023-04-28",
+          "issue_price": 114.0,
+          "actual_listing_open_price": 156.08,
+          "actual_listing_return_pct": 36.91,
+          "predicted_prob_positive_pct": 89.5,
+          "predicted_interval_low_pct": 13.14,
+          "predicted_expected_return_pct": 28.94,
+          "predicted_interval_high_pct": 43.49,
+          "prediction_error_pct": 7.97,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri MedTech Ltd (Sim-164)",
+          "slug": "sim-hist-mainboard-164",
+          "sector": "Industrials",
+          "listing_date": "2023-04-21",
+          "issue_price": 692.0,
+          "actual_listing_open_price": 854.62,
+          "actual_listing_return_pct": 23.5,
+          "predicted_prob_positive_pct": 92.8,
+          "predicted_interval_low_pct": 9.89,
+          "predicted_expected_return_pct": 30.9,
+          "predicted_interval_high_pct": 40.46,
+          "prediction_error_pct": -7.4,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega MedTech Ltd (Sim-163)",
+          "slug": "sim-hist-mainboard-163",
+          "sector": "Healthcare",
+          "listing_date": "2023-02-27",
+          "issue_price": 135.0,
+          "actual_listing_open_price": 160.1,
+          "actual_listing_return_pct": 18.59,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 10.19,
+          "predicted_expected_return_pct": 27.31,
+          "predicted_interval_high_pct": 42.86,
+          "prediction_error_pct": -8.72,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri MedTech Ltd (Sim-162)",
+          "slug": "sim-hist-mainboard-162",
+          "sector": "Financial Services",
+          "listing_date": "2023-02-22",
+          "issue_price": 552.0,
+          "actual_listing_open_price": 864.37,
+          "actual_listing_return_pct": 56.59,
+          "predicted_prob_positive_pct": 91.4,
+          "predicted_interval_low_pct": 12.8,
+          "predicted_expected_return_pct": 33.28,
+          "predicted_interval_high_pct": 43.66,
+          "prediction_error_pct": 23.31,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada MedTech Ltd (Sim-161)",
+          "slug": "sim-hist-mainboard-161",
+          "sector": "Technology",
+          "listing_date": "2023-01-27",
+          "issue_price": 828.0,
+          "actual_listing_open_price": 988.32,
+          "actual_listing_return_pct": 19.36,
+          "predicted_prob_positive_pct": 90.1,
+          "predicted_interval_low_pct": 11.56,
+          "predicted_expected_return_pct": 19.84,
+          "predicted_interval_high_pct": 42.52,
+          "prediction_error_pct": -0.48,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tapi FinServe Ltd (Sim-160)",
+          "slug": "sim-hist-mainboard-160",
+          "sector": "Logistics",
+          "listing_date": "2023-01-22",
+          "issue_price": 783.0,
+          "actual_listing_open_price": 1137.65,
+          "actual_listing_return_pct": 45.29,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 14.12,
+          "predicted_expected_return_pct": 39.42,
+          "predicted_interval_high_pct": 45.6,
+          "prediction_error_pct": 5.87,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra FinServe Ltd (Sim-159)",
+          "slug": "sim-hist-mainboard-159",
+          "sector": "Chemicals",
+          "listing_date": "2022-11-30",
+          "issue_price": 400.0,
+          "actual_listing_open_price": 491.84,
+          "actual_listing_return_pct": 22.96,
+          "predicted_prob_positive_pct": 91.4,
+          "predicted_interval_low_pct": 18.93,
+          "predicted_expected_return_pct": 25.46,
+          "predicted_interval_high_pct": 39.48,
+          "prediction_error_pct": -2.5,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi FinServe Ltd (Sim-158)",
+          "slug": "sim-hist-mainboard-158",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-11-10",
+          "issue_price": 1036.0,
+          "actual_listing_open_price": 1668.31,
+          "actual_listing_return_pct": 61.03,
+          "predicted_prob_positive_pct": 91.5,
+          "predicted_interval_low_pct": 11.51,
+          "predicted_expected_return_pct": 28.99,
+          "predicted_interval_high_pct": 41.17,
+          "prediction_error_pct": 32.04,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej FinServe Ltd (Sim-157)",
+          "slug": "sim-hist-mainboard-157",
+          "sector": "Consumer",
+          "listing_date": "2022-11-09",
+          "issue_price": 643.0,
+          "actual_listing_open_price": 848.08,
+          "actual_listing_return_pct": 31.89,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 6.67,
+          "predicted_expected_return_pct": 23.16,
+          "predicted_interval_high_pct": 43.26,
+          "prediction_error_pct": 8.73,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi FinServe Ltd (Sim-156)",
+          "slug": "sim-hist-mainboard-156",
+          "sector": "Industrials",
+          "listing_date": "2022-11-08",
+          "issue_price": 499.0,
+          "actual_listing_open_price": 580.41,
+          "actual_listing_return_pct": 16.31,
+          "predicted_prob_positive_pct": 91.4,
+          "predicted_interval_low_pct": 10.55,
+          "predicted_expected_return_pct": 17.14,
+          "predicted_interval_high_pct": 43.8,
+          "prediction_error_pct": -0.83,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra FinServe Ltd (Sim-155)",
+          "slug": "sim-hist-mainboard-155",
+          "sector": "Healthcare",
+          "listing_date": "2022-09-22",
+          "issue_price": 1092.0,
+          "actual_listing_open_price": 1155.5,
+          "actual_listing_return_pct": 5.82,
+          "predicted_prob_positive_pct": 90.1,
+          "predicted_interval_low_pct": 7.45,
+          "predicted_expected_return_pct": 15.52,
+          "predicted_interval_high_pct": 38.49,
+          "prediction_error_pct": -9.7,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal FinServe Ltd (Sim-154)",
+          "slug": "sim-hist-mainboard-154",
+          "sector": "Financial Services",
+          "listing_date": "2022-09-04",
+          "issue_price": 1086.0,
+          "actual_listing_open_price": 1088.22,
+          "actual_listing_return_pct": 0.2,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 12.07,
+          "predicted_expected_return_pct": 24.6,
+          "predicted_interval_high_pct": 42.04,
+          "prediction_error_pct": -24.4,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri FinServe Ltd (Sim-153)",
+          "slug": "sim-hist-mainboard-153",
+          "sector": "Technology",
+          "listing_date": "2022-09-03",
+          "issue_price": 1094.0,
+          "actual_listing_open_price": 1514.68,
+          "actual_listing_return_pct": 38.45,
+          "predicted_prob_positive_pct": 94.7,
+          "predicted_interval_low_pct": 12.45,
+          "predicted_expected_return_pct": 22.87,
+          "predicted_interval_high_pct": 40.83,
+          "prediction_error_pct": 15.58,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya FinServe Ltd (Sim-152)",
+          "slug": "sim-hist-mainboard-152",
+          "sector": "Logistics",
+          "listing_date": "2022-09-01",
+          "issue_price": 1138.0,
+          "actual_listing_open_price": 1411.93,
+          "actual_listing_return_pct": 24.07,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 15.9,
+          "predicted_expected_return_pct": 27.95,
+          "predicted_interval_high_pct": 33.92,
+          "prediction_error_pct": -3.88,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari FinServe Ltd (Sim-151)",
+          "slug": "sim-hist-mainboard-151",
+          "sector": "Chemicals",
+          "listing_date": "2022-08-22",
+          "issue_price": 517.0,
+          "actual_listing_open_price": 667.97,
+          "actual_listing_return_pct": 29.2,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 14.48,
+          "predicted_expected_return_pct": 35.89,
+          "predicted_interval_high_pct": 41.88,
+          "prediction_error_pct": -6.69,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura FinServe Ltd (Sim-150)",
+          "slug": "sim-hist-mainboard-150",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-08-20",
+          "issue_price": 529.0,
+          "actual_listing_open_price": 582.38,
+          "actual_listing_return_pct": 10.09,
+          "predicted_prob_positive_pct": 91.2,
+          "predicted_interval_low_pct": 17.68,
+          "predicted_expected_return_pct": 18.54,
+          "predicted_interval_high_pct": 40.6,
+          "prediction_error_pct": -8.45,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga FinServe Ltd (Sim-149)",
+          "slug": "sim-hist-mainboard-149",
+          "sector": "Consumer",
+          "listing_date": "2022-08-18",
+          "issue_price": 360.0,
+          "actual_listing_open_price": 460.47,
+          "actual_listing_return_pct": 27.91,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 13.75,
+          "predicted_expected_return_pct": 43.37,
+          "predicted_interval_high_pct": 44.62,
+          "prediction_error_pct": -15.46,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli FinServe Ltd (Sim-148)",
+          "slug": "sim-hist-mainboard-148",
+          "sector": "Industrials",
+          "listing_date": "2022-07-10",
+          "issue_price": 834.0,
+          "actual_listing_open_price": 863.89,
+          "actual_listing_return_pct": 3.58,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 15.31,
+          "predicted_expected_return_pct": 20.12,
+          "predicted_interval_high_pct": 42.69,
+          "prediction_error_pct": -16.54,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan FinServe Ltd (Sim-147)",
+          "slug": "sim-hist-mainboard-147",
+          "sector": "Healthcare",
+          "listing_date": "2022-06-29",
+          "issue_price": 1447.0,
+          "actual_listing_open_price": 1871.56,
+          "actual_listing_return_pct": 29.34,
+          "predicted_prob_positive_pct": 91.2,
+          "predicted_interval_low_pct": 14.12,
+          "predicted_expected_return_pct": 29.83,
+          "predicted_interval_high_pct": 44.3,
+          "prediction_error_pct": -0.49,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan FinServe Ltd (Sim-146)",
+          "slug": "sim-hist-mainboard-146",
+          "sector": "Financial Services",
+          "listing_date": "2022-06-26",
+          "issue_price": 1390.0,
+          "actual_listing_open_price": 1395.22,
+          "actual_listing_return_pct": 0.38,
+          "predicted_prob_positive_pct": 91.2,
+          "predicted_interval_low_pct": 14.8,
+          "predicted_expected_return_pct": 24.4,
+          "predicted_interval_high_pct": 42.66,
+          "prediction_error_pct": -24.02,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus FinServe Ltd (Sim-145)",
+          "slug": "sim-hist-mainboard-145",
+          "sector": "Technology",
+          "listing_date": "2022-06-24",
+          "issue_price": 405.0,
+          "actual_listing_open_price": 405.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.8,
+          "predicted_interval_low_pct": 12.59,
+          "predicted_expected_return_pct": 24.6,
+          "predicted_interval_high_pct": 41.09,
+          "prediction_error_pct": -24.6,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri FinServe Ltd (Sim-144)",
+          "slug": "sim-hist-mainboard-144",
+          "sector": "Logistics",
+          "listing_date": "2022-06-06",
+          "issue_price": 1134.0,
+          "actual_listing_open_price": 1621.22,
+          "actual_listing_return_pct": 42.96,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 15.84,
+          "predicted_expected_return_pct": 37.08,
+          "predicted_interval_high_pct": 45.06,
+          "prediction_error_pct": 5.88,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega FinServe Ltd (Sim-143)",
+          "slug": "sim-hist-mainboard-143",
+          "sector": "Chemicals",
+          "listing_date": "2022-05-05",
+          "issue_price": 1053.0,
+          "actual_listing_open_price": 1357.34,
+          "actual_listing_return_pct": 28.9,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 15.62,
+          "predicted_expected_return_pct": 31.98,
+          "predicted_interval_high_pct": 44.06,
+          "prediction_error_pct": -3.08,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri FinServe Ltd (Sim-142)",
+          "slug": "sim-hist-mainboard-142",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-04-29",
+          "issue_price": 672.0,
+          "actual_listing_open_price": 831.84,
+          "actual_listing_return_pct": 23.79,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 15.83,
+          "predicted_expected_return_pct": 34.74,
+          "predicted_interval_high_pct": 47.84,
+          "prediction_error_pct": -10.95,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada FinServe Ltd (Sim-141)",
+          "slug": "sim-hist-mainboard-141",
+          "sector": "Consumer",
+          "listing_date": "2022-04-15",
+          "issue_price": 1309.0,
+          "actual_listing_open_price": 1773.78,
+          "actual_listing_return_pct": 35.51,
+          "predicted_prob_positive_pct": 92.0,
+          "predicted_interval_low_pct": 11.53,
+          "predicted_expected_return_pct": 27.46,
+          "predicted_interval_high_pct": 45.24,
+          "prediction_error_pct": 8.05,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tapi Components Ltd (Sim-140)",
+          "slug": "sim-hist-mainboard-140",
+          "sector": "Industrials",
+          "listing_date": "2022-04-13",
+          "issue_price": 538.0,
+          "actual_listing_open_price": 632.65,
+          "actual_listing_return_pct": 17.59,
+          "predicted_prob_positive_pct": 92.0,
+          "predicted_interval_low_pct": 12.42,
+          "predicted_expected_return_pct": 24.63,
+          "predicted_interval_high_pct": 41.35,
+          "prediction_error_pct": -7.04,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra Components Ltd (Sim-139)",
+          "slug": "sim-hist-mainboard-139",
+          "sector": "Healthcare",
+          "listing_date": "2022-04-03",
+          "issue_price": 224.0,
+          "actual_listing_open_price": 224.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 17.53,
+          "predicted_expected_return_pct": 30.4,
+          "predicted_interval_high_pct": 46.8,
+          "prediction_error_pct": -30.4,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi Components Ltd (Sim-138)",
+          "slug": "sim-hist-mainboard-138",
+          "sector": "Financial Services",
+          "listing_date": "2022-03-05",
+          "issue_price": 560.0,
+          "actual_listing_open_price": 882.53,
+          "actual_listing_return_pct": 57.59,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 19.59,
+          "predicted_expected_return_pct": 41.63,
+          "predicted_interval_high_pct": 39.63,
+          "prediction_error_pct": 15.96,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej Components Ltd (Sim-137)",
+          "slug": "sim-hist-mainboard-137",
+          "sector": "Technology",
+          "listing_date": "2022-03-04",
+          "issue_price": 517.0,
+          "actual_listing_open_price": 642.81,
+          "actual_listing_return_pct": 24.33,
+          "predicted_prob_positive_pct": 91.5,
+          "predicted_interval_low_pct": 8.96,
+          "predicted_expected_return_pct": 25.5,
+          "predicted_interval_high_pct": 46.3,
+          "prediction_error_pct": -1.17,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi Components Ltd (Sim-136)",
+          "slug": "sim-hist-mainboard-136",
+          "sector": "Logistics",
+          "listing_date": "2022-01-21",
+          "issue_price": 250.0,
+          "actual_listing_open_price": 250.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 15.6,
+          "predicted_expected_return_pct": 31.42,
+          "predicted_interval_high_pct": 41.07,
+          "prediction_error_pct": -31.42,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra Components Ltd (Sim-135)",
+          "slug": "sim-hist-mainboard-135",
+          "sector": "Chemicals",
+          "listing_date": "2021-12-24",
+          "issue_price": 312.0,
+          "actual_listing_open_price": 338.08,
+          "actual_listing_return_pct": 8.36,
+          "predicted_prob_positive_pct": 91.6,
+          "predicted_interval_low_pct": 14.67,
+          "predicted_expected_return_pct": 30.24,
+          "predicted_interval_high_pct": 44.6,
+          "prediction_error_pct": -21.88,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal Components Ltd (Sim-134)",
+          "slug": "sim-hist-mainboard-134",
+          "sector": "Energy & Infra",
+          "listing_date": "2021-12-16",
+          "issue_price": 150.0,
+          "actual_listing_open_price": 206.7,
+          "actual_listing_return_pct": 37.8,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 16.82,
+          "predicted_expected_return_pct": 38.04,
+          "predicted_interval_high_pct": 53.45,
+          "prediction_error_pct": -0.24,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri Components Ltd (Sim-133)",
+          "slug": "sim-hist-mainboard-133",
+          "sector": "Consumer",
+          "listing_date": "2021-12-04",
+          "issue_price": 1076.0,
+          "actual_listing_open_price": 1374.64,
+          "actual_listing_return_pct": 27.75,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 15.82,
+          "predicted_expected_return_pct": 40.34,
+          "predicted_interval_high_pct": 49.66,
+          "prediction_error_pct": -12.59,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya Components Ltd (Sim-132)",
+          "slug": "sim-hist-mainboard-132",
+          "sector": "Industrials",
+          "listing_date": "2021-11-28",
+          "issue_price": 382.0,
+          "actual_listing_open_price": 426.14,
+          "actual_listing_return_pct": 11.55,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 13.61,
+          "predicted_expected_return_pct": 22.69,
+          "predicted_interval_high_pct": 42.7,
+          "prediction_error_pct": -11.14,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari Components Ltd (Sim-131)",
+          "slug": "sim-hist-mainboard-131",
+          "sector": "Healthcare",
+          "listing_date": "2021-11-26",
+          "issue_price": 800.0,
+          "actual_listing_open_price": 1010.86,
+          "actual_listing_return_pct": 26.36,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 17.58,
+          "predicted_expected_return_pct": 36.93,
+          "predicted_interval_high_pct": 42.42,
+          "prediction_error_pct": -10.57,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura Components Ltd (Sim-130)",
+          "slug": "sim-hist-mainboard-130",
+          "sector": "Financial Services",
+          "listing_date": "2021-08-28",
+          "issue_price": 568.0,
+          "actual_listing_open_price": 777.33,
+          "actual_listing_return_pct": 36.85,
+          "predicted_prob_positive_pct": 91.2,
+          "predicted_interval_low_pct": 9.14,
+          "predicted_expected_return_pct": 31.84,
+          "predicted_interval_high_pct": 50.25,
+          "prediction_error_pct": 5.01,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga Components Ltd (Sim-129)",
+          "slug": "sim-hist-mainboard-129",
+          "sector": "Technology",
+          "listing_date": "2021-08-11",
+          "issue_price": 169.0,
+          "actual_listing_open_price": 176.78,
+          "actual_listing_return_pct": 4.6,
+          "predicted_prob_positive_pct": 91.2,
+          "predicted_interval_low_pct": 12.19,
+          "predicted_expected_return_pct": 26.87,
+          "predicted_interval_high_pct": 40.86,
+          "prediction_error_pct": -22.27,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli Components Ltd (Sim-128)",
+          "slug": "sim-hist-mainboard-128",
+          "sector": "Logistics",
+          "listing_date": "2021-04-21",
+          "issue_price": 818.0,
+          "actual_listing_open_price": 1181.25,
+          "actual_listing_return_pct": 44.41,
+          "predicted_prob_positive_pct": 89.3,
+          "predicted_interval_low_pct": 14.06,
+          "predicted_expected_return_pct": 32.09,
+          "predicted_interval_high_pct": 43.64,
+          "prediction_error_pct": 12.32,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan Components Ltd (Sim-127)",
+          "slug": "sim-hist-mainboard-127",
+          "sector": "Chemicals",
+          "listing_date": "2021-03-28",
+          "issue_price": 979.0,
+          "actual_listing_open_price": 1337.64,
+          "actual_listing_return_pct": 36.63,
+          "predicted_prob_positive_pct": 93.9,
+          "predicted_interval_low_pct": 9.98,
+          "predicted_expected_return_pct": 28.68,
+          "predicted_interval_high_pct": 49.94,
+          "prediction_error_pct": 7.95,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan Components Ltd (Sim-126)",
+          "slug": "sim-hist-mainboard-126",
+          "sector": "Energy & Infra",
+          "listing_date": "2021-03-15",
+          "issue_price": 274.0,
+          "actual_listing_open_price": 317.94,
+          "actual_listing_return_pct": 16.04,
+          "predicted_prob_positive_pct": 94.7,
+          "predicted_interval_low_pct": 4.16,
+          "predicted_expected_return_pct": 17.07,
+          "predicted_interval_high_pct": 57.03,
+          "prediction_error_pct": -1.03,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus Components Ltd (Sim-125)",
+          "slug": "sim-hist-mainboard-125",
+          "sector": "Consumer",
+          "listing_date": "2021-03-14",
+          "issue_price": 1340.0,
+          "actual_listing_open_price": 1790.94,
+          "actual_listing_return_pct": 33.65,
+          "predicted_prob_positive_pct": 91.9,
+          "predicted_interval_low_pct": 19.97,
+          "predicted_expected_return_pct": 24.4,
+          "predicted_interval_high_pct": 48.61,
+          "prediction_error_pct": 9.25,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri Components Ltd (Sim-124)",
+          "slug": "sim-hist-mainboard-124",
+          "sector": "Industrials",
+          "listing_date": "2021-03-11",
+          "issue_price": 1381.0,
+          "actual_listing_open_price": 1997.13,
+          "actual_listing_return_pct": 44.61,
+          "predicted_prob_positive_pct": 96.2,
+          "predicted_interval_low_pct": 12.35,
+          "predicted_expected_return_pct": 34.66,
+          "predicted_interval_high_pct": 47.4,
+          "prediction_error_pct": 9.95,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega Components Ltd (Sim-123)",
+          "slug": "sim-hist-mainboard-123",
+          "sector": "Healthcare",
+          "listing_date": "2021-02-18",
+          "issue_price": 617.0,
+          "actual_listing_open_price": 695.66,
+          "actual_listing_return_pct": 12.75,
+          "predicted_prob_positive_pct": 89.4,
+          "predicted_interval_low_pct": 19.9,
+          "predicted_expected_return_pct": 31.03,
+          "predicted_interval_high_pct": 39.87,
+          "prediction_error_pct": -18.28,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri Components Ltd (Sim-122)",
+          "slug": "sim-hist-mainboard-122",
+          "sector": "Financial Services",
+          "listing_date": "2021-02-10",
+          "issue_price": 1107.0,
+          "actual_listing_open_price": 1107.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 10.6,
+          "predicted_expected_return_pct": 28.99,
+          "predicted_interval_high_pct": 46.76,
+          "prediction_error_pct": -28.99,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada Components Ltd (Sim-121)",
+          "slug": "sim-hist-mainboard-121",
+          "sector": "Technology",
+          "listing_date": "2021-02-04",
+          "issue_price": 742.0,
+          "actual_listing_open_price": 1112.51,
+          "actual_listing_return_pct": 49.93,
+          "predicted_prob_positive_pct": 92.3,
+          "predicted_interval_low_pct": 10.64,
+          "predicted_expected_return_pct": 34.74,
+          "predicted_interval_high_pct": 49.83,
+          "prediction_error_pct": 15.19,
+          "evaluation_type": "chronological_backtest"
+        }
+      ]
+    },
+    "day_2_eod": {
+      "winning_model": "catboost",
+      "ensemble_adopted": false,
+      "active_features": [
+        "revenue_cagr_3y_pct",
+        "pat_growth_pct",
+        "ebitda_margin_pct",
+        "debt_to_equity",
+        "roe_pct",
+        "roce_pct",
+        "eps_growth_pct",
+        "ocf_to_pat_ratio",
+        "ipo_pe_ratio",
+        "peer_median_pe",
+        "relative_pe_discount",
+        "is_loss_making",
+        "pb_ratio",
+        "ev_ebitda",
+        "log_qib_x",
+        "qib_momentum_x",
+        "nifty_5d_return_pct",
+        "nifty_10d_return_pct",
+        "nifty_30d_return_pct",
+        "india_vix",
+        "sector_30d_return_pct",
+        "market_breadth_adv_dec",
+        "recent_ipo_avg_gain_pct",
+        "log_issue_size_cr",
+        "fresh_issue_pct",
+        "ofs_pct",
+        "promoter_dilution_pct",
+        "company_age_years",
+        "lead_manager_hist_pos_rate",
+        "news_sentiment_score",
+        "sector_sentiment_score",
+        "rhp_risk_score"
+      ],
+      "sample_size_total": 180,
+      "sample_size_unseen_test": 78,
+      "quantile_metrics": {
+        "mae_return_pct": 12.17,
+        "interval_coverage_80pct": 57.7
+      },
+      "baseline_comparison": {
+        "baseline_brier": 0.08184317726650545,
+        "winning_brier": 0.0813,
+        "brier_improvement": 0.0005,
+        "baseline_roc_auc": 0.4476861167002012,
+        "winning_roc_auc": 0.5211
+      },
+      "models": {
+        "historical_base_rate": {
+          "sample_size": 78,
+          "brier_score": 0.0818,
+          "log_loss": 0.303,
+          "roc_auc": 0.4477,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9156,
+              "observed_positive_rate": 0.9231
+            },
+            {
+              "predicted_prob_mean": 0.9216,
+              "observed_positive_rate": 0.9231
+            },
+            {
+              "predicted_prob_mean": 0.9219,
+              "observed_positive_rate": 0.8846
+            }
+          ]
+        },
+        "logistic_regression": {
+          "sample_size": 78,
+          "brier_score": 0.0845,
+          "log_loss": 0.3204,
+          "roc_auc": 0.3561,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8745,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9066,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9198,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9309,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9406,
+              "observed_positive_rate": 0.8125
+            }
+          ]
+        },
+        "random_forest": {
+          "sample_size": 78,
+          "brier_score": 0.0829,
+          "log_loss": 0.3085,
+          "roc_auc": 0.326,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8932,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9068,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.914,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9191,
+              "observed_positive_rate": 0.8
+            },
+            {
+              "predicted_prob_mean": 0.9302,
+              "observed_positive_rate": 0.875
+            }
+          ]
+        },
+        "xgboost": {
+          "sample_size": 78,
+          "brier_score": 0.0822,
+          "log_loss": 0.3042,
+          "roc_auc": 0.499,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.894,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9144,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9184,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9229,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9359,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        },
+        "lightgbm": {
+          "sample_size": 78,
+          "brier_score": 0.0818,
+          "log_loss": 0.303,
+          "roc_auc": 0.5171,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9038,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9097,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9114,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9129,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9339,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        },
+        "catboost": {
+          "sample_size": 78,
+          "brier_score": 0.0813,
+          "log_loss": 0.2989,
+          "roc_auc": 0.5211,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9005,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9064,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9095,
+              "observed_positive_rate": 0.8125
+            },
+            {
+              "predicted_prob_mean": 0.915,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9322,
+              "observed_positive_rate": 1.0
+            }
+          ]
+        },
+        "tree_ensemble": {
+          "sample_size": 78,
+          "brier_score": 0.0817,
+          "log_loss": 0.3016,
+          "roc_auc": 0.5272,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9051,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9108,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9134,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9155,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9287,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        }
+      },
+      "yearly_performance": [
+        {
+          "year": "2020",
+          "count": 16,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9169,
+          "brier_score": 0.0072
+        },
+        {
+          "year": "2021",
+          "count": 17,
+          "actual_positive_rate": 0.8824,
+          "mean_pred_prob": 0.9102,
+          "brier_score": 0.1047
+        },
+        {
+          "year": "2022",
+          "count": 24,
+          "actual_positive_rate": 0.875,
+          "mean_pred_prob": 0.9136,
+          "brier_score": 0.1104
+        },
+        {
+          "year": "2023",
+          "count": 21,
+          "actual_positive_rate": 0.9048,
+          "mean_pred_prob": 0.9108,
+          "brier_score": 0.0856
+        }
+      ],
+      "sector_performance": [
+        {
+          "sector": "Chemicals",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.91
+        },
+        {
+          "sector": "Consumer",
+          "count": 9,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9109
+        },
+        {
+          "sector": "Energy & Infra",
+          "count": 9,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9076
+        },
+        {
+          "sector": "Financial Services",
+          "count": 10,
+          "actual_positive_rate": 0.8,
+          "mean_pred_prob": 0.9144
+        },
+        {
+          "sector": "Healthcare",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.9132
+        },
+        {
+          "sector": "Industrials",
+          "count": 10,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9174
+        },
+        {
+          "sector": "Logistics",
+          "count": 10,
+          "actual_positive_rate": 0.8,
+          "mean_pred_prob": 0.9087
+        },
+        {
+          "sector": "Technology",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.9192
+        }
+      ],
+      "probability_bucket_analysis": [
+        {
+          "bucket": "80-100%",
+          "count": 78,
+          "predicted_avg_pct": 91.3,
+          "actual_positive_pct": 91.0
+        }
+      ],
+      "data_drift": {
+        "drifted_feature_count": 0,
+        "top_drifted_features": []
+      },
+      "historical_records": [
+        {
+          "company_name": "Tapi MedTech Ltd (Sim-180)",
+          "slug": "sim-hist-mainboard-180",
+          "sector": "Industrials",
+          "listing_date": "2023-08-22",
+          "issue_price": 538.0,
+          "actual_listing_open_price": 731.16,
+          "actual_listing_return_pct": 35.9,
+          "predicted_prob_positive_pct": 91.2,
+          "predicted_interval_low_pct": 7.91,
+          "predicted_expected_return_pct": 28.07,
+          "predicted_interval_high_pct": 44.09,
+          "prediction_error_pct": 7.83,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra MedTech Ltd (Sim-179)",
+          "slug": "sim-hist-mainboard-179",
+          "sector": "Healthcare",
+          "listing_date": "2023-08-14",
+          "issue_price": 531.0,
+          "actual_listing_open_price": 794.78,
+          "actual_listing_return_pct": 49.68,
+          "predicted_prob_positive_pct": 90.5,
+          "predicted_interval_low_pct": 13.06,
+          "predicted_expected_return_pct": 32.34,
+          "predicted_interval_high_pct": 46.43,
+          "prediction_error_pct": 17.34,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi MedTech Ltd (Sim-178)",
+          "slug": "sim-hist-mainboard-178",
+          "sector": "Financial Services",
+          "listing_date": "2023-08-11",
+          "issue_price": 990.0,
+          "actual_listing_open_price": 1368.2,
+          "actual_listing_return_pct": 38.2,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 17.08,
+          "predicted_expected_return_pct": 25.6,
+          "predicted_interval_high_pct": 38.08,
+          "prediction_error_pct": 12.6,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej MedTech Ltd (Sim-177)",
+          "slug": "sim-hist-mainboard-177",
+          "sector": "Technology",
+          "listing_date": "2023-08-02",
+          "issue_price": 992.0,
+          "actual_listing_open_price": 1113.26,
+          "actual_listing_return_pct": 12.22,
+          "predicted_prob_positive_pct": 92.2,
+          "predicted_interval_low_pct": 9.04,
+          "predicted_expected_return_pct": 30.75,
+          "predicted_interval_high_pct": 43.65,
+          "prediction_error_pct": -18.53,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi MedTech Ltd (Sim-176)",
+          "slug": "sim-hist-mainboard-176",
+          "sector": "Logistics",
+          "listing_date": "2023-07-24",
+          "issue_price": 120.0,
+          "actual_listing_open_price": 120.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 7.58,
+          "predicted_expected_return_pct": 27.82,
+          "predicted_interval_high_pct": 39.8,
+          "prediction_error_pct": -27.82,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra MedTech Ltd (Sim-175)",
+          "slug": "sim-hist-mainboard-175",
+          "sector": "Chemicals",
+          "listing_date": "2023-07-20",
+          "issue_price": 1415.0,
+          "actual_listing_open_price": 1880.53,
+          "actual_listing_return_pct": 32.9,
+          "predicted_prob_positive_pct": 92.2,
+          "predicted_interval_low_pct": 1.11,
+          "predicted_expected_return_pct": 22.21,
+          "predicted_interval_high_pct": 46.28,
+          "prediction_error_pct": 10.69,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal MedTech Ltd (Sim-174)",
+          "slug": "sim-hist-mainboard-174",
+          "sector": "Energy & Infra",
+          "listing_date": "2023-07-19",
+          "issue_price": 1225.0,
+          "actual_listing_open_price": 1616.37,
+          "actual_listing_return_pct": 31.95,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 12.07,
+          "predicted_expected_return_pct": 22.12,
+          "predicted_interval_high_pct": 40.93,
+          "prediction_error_pct": 9.83,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri MedTech Ltd (Sim-173)",
+          "slug": "sim-hist-mainboard-173",
+          "sector": "Consumer",
+          "listing_date": "2023-07-12",
+          "issue_price": 1009.0,
+          "actual_listing_open_price": 1467.96,
+          "actual_listing_return_pct": 45.49,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 13.41,
+          "predicted_expected_return_pct": 37.74,
+          "predicted_interval_high_pct": 44.27,
+          "prediction_error_pct": 7.75,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya MedTech Ltd (Sim-172)",
+          "slug": "sim-hist-mainboard-172",
+          "sector": "Industrials",
+          "listing_date": "2023-07-11",
+          "issue_price": 597.0,
+          "actual_listing_open_price": 811.53,
+          "actual_listing_return_pct": 35.93,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 13.14,
+          "predicted_expected_return_pct": 17.71,
+          "predicted_interval_high_pct": 39.62,
+          "prediction_error_pct": 18.22,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari MedTech Ltd (Sim-171)",
+          "slug": "sim-hist-mainboard-171",
+          "sector": "Healthcare",
+          "listing_date": "2023-06-23",
+          "issue_price": 208.0,
+          "actual_listing_open_price": 257.29,
+          "actual_listing_return_pct": 23.7,
+          "predicted_prob_positive_pct": 91.4,
+          "predicted_interval_low_pct": 9.92,
+          "predicted_expected_return_pct": 24.49,
+          "predicted_interval_high_pct": 40.7,
+          "prediction_error_pct": -0.79,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura MedTech Ltd (Sim-170)",
+          "slug": "sim-hist-mainboard-170",
+          "sector": "Financial Services",
+          "listing_date": "2023-06-14",
+          "issue_price": 1414.0,
+          "actual_listing_open_price": 1400.97,
+          "actual_listing_return_pct": -0.92,
+          "predicted_prob_positive_pct": 90.4,
+          "predicted_interval_low_pct": 4.76,
+          "predicted_expected_return_pct": 19.0,
+          "predicted_interval_high_pct": 40.47,
+          "prediction_error_pct": -19.92,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga MedTech Ltd (Sim-169)",
+          "slug": "sim-hist-mainboard-169",
+          "sector": "Technology",
+          "listing_date": "2023-05-30",
+          "issue_price": 410.0,
+          "actual_listing_open_price": 594.66,
+          "actual_listing_return_pct": 45.04,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 13.07,
+          "predicted_expected_return_pct": 39.24,
+          "predicted_interval_high_pct": 42.67,
+          "prediction_error_pct": 5.8,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli MedTech Ltd (Sim-168)",
+          "slug": "sim-hist-mainboard-168",
+          "sector": "Logistics",
+          "listing_date": "2023-05-19",
+          "issue_price": 267.0,
+          "actual_listing_open_price": 330.59,
+          "actual_listing_return_pct": 23.82,
+          "predicted_prob_positive_pct": 93.0,
+          "predicted_interval_low_pct": 4.04,
+          "predicted_expected_return_pct": 23.95,
+          "predicted_interval_high_pct": 37.14,
+          "prediction_error_pct": -0.13,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan MedTech Ltd (Sim-167)",
+          "slug": "sim-hist-mainboard-167",
+          "sector": "Chemicals",
+          "listing_date": "2023-05-16",
+          "issue_price": 655.0,
+          "actual_listing_open_price": 786.9,
+          "actual_listing_return_pct": 20.14,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 12.72,
+          "predicted_expected_return_pct": 27.7,
+          "predicted_interval_high_pct": 37.09,
+          "prediction_error_pct": -7.56,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan MedTech Ltd (Sim-166)",
+          "slug": "sim-hist-mainboard-166",
+          "sector": "Energy & Infra",
+          "listing_date": "2023-05-03",
+          "issue_price": 943.0,
+          "actual_listing_open_price": 1306.23,
+          "actual_listing_return_pct": 38.52,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 3.68,
+          "predicted_expected_return_pct": 19.74,
+          "predicted_interval_high_pct": 42.37,
+          "prediction_error_pct": 18.78,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus MedTech Ltd (Sim-165)",
+          "slug": "sim-hist-mainboard-165",
+          "sector": "Consumer",
+          "listing_date": "2023-04-28",
+          "issue_price": 114.0,
+          "actual_listing_open_price": 156.08,
+          "actual_listing_return_pct": 36.91,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 11.79,
+          "predicted_expected_return_pct": 31.18,
+          "predicted_interval_high_pct": 44.19,
+          "prediction_error_pct": 5.73,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri MedTech Ltd (Sim-164)",
+          "slug": "sim-hist-mainboard-164",
+          "sector": "Industrials",
+          "listing_date": "2023-04-21",
+          "issue_price": 692.0,
+          "actual_listing_open_price": 854.62,
+          "actual_listing_return_pct": 23.5,
+          "predicted_prob_positive_pct": 92.1,
+          "predicted_interval_low_pct": 16.14,
+          "predicted_expected_return_pct": 34.16,
+          "predicted_interval_high_pct": 40.06,
+          "prediction_error_pct": -10.66,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega MedTech Ltd (Sim-163)",
+          "slug": "sim-hist-mainboard-163",
+          "sector": "Healthcare",
+          "listing_date": "2023-02-27",
+          "issue_price": 135.0,
+          "actual_listing_open_price": 160.1,
+          "actual_listing_return_pct": 18.59,
+          "predicted_prob_positive_pct": 91.7,
+          "predicted_interval_low_pct": 12.34,
+          "predicted_expected_return_pct": 30.92,
+          "predicted_interval_high_pct": 42.58,
+          "prediction_error_pct": -12.33,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri MedTech Ltd (Sim-162)",
+          "slug": "sim-hist-mainboard-162",
+          "sector": "Financial Services",
+          "listing_date": "2023-02-22",
+          "issue_price": 552.0,
+          "actual_listing_open_price": 864.37,
+          "actual_listing_return_pct": 56.59,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 11.75,
+          "predicted_expected_return_pct": 31.99,
+          "predicted_interval_high_pct": 42.18,
+          "prediction_error_pct": 24.6,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada MedTech Ltd (Sim-161)",
+          "slug": "sim-hist-mainboard-161",
+          "sector": "Technology",
+          "listing_date": "2023-01-27",
+          "issue_price": 828.0,
+          "actual_listing_open_price": 988.32,
+          "actual_listing_return_pct": 19.36,
+          "predicted_prob_positive_pct": 90.4,
+          "predicted_interval_low_pct": 11.49,
+          "predicted_expected_return_pct": 20.41,
+          "predicted_interval_high_pct": 40.68,
+          "prediction_error_pct": -1.05,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tapi FinServe Ltd (Sim-160)",
+          "slug": "sim-hist-mainboard-160",
+          "sector": "Logistics",
+          "listing_date": "2023-01-22",
+          "issue_price": 783.0,
+          "actual_listing_open_price": 1137.65,
+          "actual_listing_return_pct": 45.29,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 13.61,
+          "predicted_expected_return_pct": 42.87,
+          "predicted_interval_high_pct": 43.84,
+          "prediction_error_pct": 2.42,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra FinServe Ltd (Sim-159)",
+          "slug": "sim-hist-mainboard-159",
+          "sector": "Chemicals",
+          "listing_date": "2022-11-30",
+          "issue_price": 400.0,
+          "actual_listing_open_price": 491.84,
+          "actual_listing_return_pct": 22.96,
+          "predicted_prob_positive_pct": 92.9,
+          "predicted_interval_low_pct": 13.88,
+          "predicted_expected_return_pct": 34.3,
+          "predicted_interval_high_pct": 39.63,
+          "prediction_error_pct": -11.34,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi FinServe Ltd (Sim-158)",
+          "slug": "sim-hist-mainboard-158",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-11-10",
+          "issue_price": 1036.0,
+          "actual_listing_open_price": 1668.31,
+          "actual_listing_return_pct": 61.03,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 12.24,
+          "predicted_expected_return_pct": 36.72,
+          "predicted_interval_high_pct": 40.28,
+          "prediction_error_pct": 24.31,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej FinServe Ltd (Sim-157)",
+          "slug": "sim-hist-mainboard-157",
+          "sector": "Consumer",
+          "listing_date": "2022-11-09",
+          "issue_price": 643.0,
+          "actual_listing_open_price": 848.08,
+          "actual_listing_return_pct": 31.89,
+          "predicted_prob_positive_pct": 90.5,
+          "predicted_interval_low_pct": 5.25,
+          "predicted_expected_return_pct": 21.59,
+          "predicted_interval_high_pct": 43.68,
+          "prediction_error_pct": 10.3,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi FinServe Ltd (Sim-156)",
+          "slug": "sim-hist-mainboard-156",
+          "sector": "Industrials",
+          "listing_date": "2022-11-08",
+          "issue_price": 499.0,
+          "actual_listing_open_price": 580.41,
+          "actual_listing_return_pct": 16.31,
+          "predicted_prob_positive_pct": 90.8,
+          "predicted_interval_low_pct": 12.24,
+          "predicted_expected_return_pct": 19.62,
+          "predicted_interval_high_pct": 41.41,
+          "prediction_error_pct": -3.31,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra FinServe Ltd (Sim-155)",
+          "slug": "sim-hist-mainboard-155",
+          "sector": "Healthcare",
+          "listing_date": "2022-09-22",
+          "issue_price": 1092.0,
+          "actual_listing_open_price": 1155.5,
+          "actual_listing_return_pct": 5.82,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 10.14,
+          "predicted_expected_return_pct": 19.14,
+          "predicted_interval_high_pct": 36.25,
+          "prediction_error_pct": -13.32,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal FinServe Ltd (Sim-154)",
+          "slug": "sim-hist-mainboard-154",
+          "sector": "Financial Services",
+          "listing_date": "2022-09-04",
+          "issue_price": 1086.0,
+          "actual_listing_open_price": 1088.22,
+          "actual_listing_return_pct": 0.2,
+          "predicted_prob_positive_pct": 90.8,
+          "predicted_interval_low_pct": 13.51,
+          "predicted_expected_return_pct": 25.78,
+          "predicted_interval_high_pct": 43.14,
+          "prediction_error_pct": -25.58,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri FinServe Ltd (Sim-153)",
+          "slug": "sim-hist-mainboard-153",
+          "sector": "Technology",
+          "listing_date": "2022-09-03",
+          "issue_price": 1094.0,
+          "actual_listing_open_price": 1514.68,
+          "actual_listing_return_pct": 38.45,
+          "predicted_prob_positive_pct": 94.9,
+          "predicted_interval_low_pct": 13.05,
+          "predicted_expected_return_pct": 23.81,
+          "predicted_interval_high_pct": 44.63,
+          "prediction_error_pct": 14.64,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya FinServe Ltd (Sim-152)",
+          "slug": "sim-hist-mainboard-152",
+          "sector": "Logistics",
+          "listing_date": "2022-09-01",
+          "issue_price": 1138.0,
+          "actual_listing_open_price": 1411.93,
+          "actual_listing_return_pct": 24.07,
+          "predicted_prob_positive_pct": 90.6,
+          "predicted_interval_low_pct": 15.22,
+          "predicted_expected_return_pct": 28.9,
+          "predicted_interval_high_pct": 43.01,
+          "prediction_error_pct": -4.83,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari FinServe Ltd (Sim-151)",
+          "slug": "sim-hist-mainboard-151",
+          "sector": "Chemicals",
+          "listing_date": "2022-08-22",
+          "issue_price": 517.0,
+          "actual_listing_open_price": 667.97,
+          "actual_listing_return_pct": 29.2,
+          "predicted_prob_positive_pct": 90.6,
+          "predicted_interval_low_pct": 15.29,
+          "predicted_expected_return_pct": 35.73,
+          "predicted_interval_high_pct": 43.78,
+          "prediction_error_pct": -6.53,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura FinServe Ltd (Sim-150)",
+          "slug": "sim-hist-mainboard-150",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-08-20",
+          "issue_price": 529.0,
+          "actual_listing_open_price": 582.38,
+          "actual_listing_return_pct": 10.09,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 16.31,
+          "predicted_expected_return_pct": 19.68,
+          "predicted_interval_high_pct": 41.25,
+          "prediction_error_pct": -9.59,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga FinServe Ltd (Sim-149)",
+          "slug": "sim-hist-mainboard-149",
+          "sector": "Consumer",
+          "listing_date": "2022-08-18",
+          "issue_price": 360.0,
+          "actual_listing_open_price": 460.47,
+          "actual_listing_return_pct": 27.91,
+          "predicted_prob_positive_pct": 90.6,
+          "predicted_interval_low_pct": 13.47,
+          "predicted_expected_return_pct": 45.23,
+          "predicted_interval_high_pct": 46.09,
+          "prediction_error_pct": -17.32,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli FinServe Ltd (Sim-148)",
+          "slug": "sim-hist-mainboard-148",
+          "sector": "Industrials",
+          "listing_date": "2022-07-10",
+          "issue_price": 834.0,
+          "actual_listing_open_price": 863.89,
+          "actual_listing_return_pct": 3.58,
+          "predicted_prob_positive_pct": 90.6,
+          "predicted_interval_low_pct": 15.6,
+          "predicted_expected_return_pct": 22.01,
+          "predicted_interval_high_pct": 44.54,
+          "prediction_error_pct": -18.43,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan FinServe Ltd (Sim-147)",
+          "slug": "sim-hist-mainboard-147",
+          "sector": "Healthcare",
+          "listing_date": "2022-06-29",
+          "issue_price": 1447.0,
+          "actual_listing_open_price": 1871.56,
+          "actual_listing_return_pct": 29.34,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 13.45,
+          "predicted_expected_return_pct": 20.9,
+          "predicted_interval_high_pct": 43.93,
+          "prediction_error_pct": 8.44,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan FinServe Ltd (Sim-146)",
+          "slug": "sim-hist-mainboard-146",
+          "sector": "Financial Services",
+          "listing_date": "2022-06-26",
+          "issue_price": 1390.0,
+          "actual_listing_open_price": 1395.22,
+          "actual_listing_return_pct": 0.38,
+          "predicted_prob_positive_pct": 91.9,
+          "predicted_interval_low_pct": 15.42,
+          "predicted_expected_return_pct": 18.32,
+          "predicted_interval_high_pct": 41.96,
+          "prediction_error_pct": -17.94,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus FinServe Ltd (Sim-145)",
+          "slug": "sim-hist-mainboard-145",
+          "sector": "Technology",
+          "listing_date": "2022-06-24",
+          "issue_price": 405.0,
+          "actual_listing_open_price": 405.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.7,
+          "predicted_interval_low_pct": 9.09,
+          "predicted_expected_return_pct": 18.75,
+          "predicted_interval_high_pct": 41.64,
+          "prediction_error_pct": -18.75,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri FinServe Ltd (Sim-144)",
+          "slug": "sim-hist-mainboard-144",
+          "sector": "Logistics",
+          "listing_date": "2022-06-06",
+          "issue_price": 1134.0,
+          "actual_listing_open_price": 1621.22,
+          "actual_listing_return_pct": 42.96,
+          "predicted_prob_positive_pct": 90.6,
+          "predicted_interval_low_pct": 16.7,
+          "predicted_expected_return_pct": 34.91,
+          "predicted_interval_high_pct": 45.64,
+          "prediction_error_pct": 8.05,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega FinServe Ltd (Sim-143)",
+          "slug": "sim-hist-mainboard-143",
+          "sector": "Chemicals",
+          "listing_date": "2022-05-05",
+          "issue_price": 1053.0,
+          "actual_listing_open_price": 1357.34,
+          "actual_listing_return_pct": 28.9,
+          "predicted_prob_positive_pct": 90.5,
+          "predicted_interval_low_pct": 16.1,
+          "predicted_expected_return_pct": 32.74,
+          "predicted_interval_high_pct": 43.18,
+          "prediction_error_pct": -3.84,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri FinServe Ltd (Sim-142)",
+          "slug": "sim-hist-mainboard-142",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-04-29",
+          "issue_price": 672.0,
+          "actual_listing_open_price": 831.84,
+          "actual_listing_return_pct": 23.79,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 13.45,
+          "predicted_expected_return_pct": 31.53,
+          "predicted_interval_high_pct": 47.54,
+          "prediction_error_pct": -7.74,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada FinServe Ltd (Sim-141)",
+          "slug": "sim-hist-mainboard-141",
+          "sector": "Consumer",
+          "listing_date": "2022-04-15",
+          "issue_price": 1309.0,
+          "actual_listing_open_price": 1773.78,
+          "actual_listing_return_pct": 35.51,
+          "predicted_prob_positive_pct": 93.7,
+          "predicted_interval_low_pct": 10.91,
+          "predicted_expected_return_pct": 28.39,
+          "predicted_interval_high_pct": 48.6,
+          "prediction_error_pct": 7.12,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tapi Components Ltd (Sim-140)",
+          "slug": "sim-hist-mainboard-140",
+          "sector": "Industrials",
+          "listing_date": "2022-04-13",
+          "issue_price": 538.0,
+          "actual_listing_open_price": 632.65,
+          "actual_listing_return_pct": 17.59,
+          "predicted_prob_positive_pct": 94.0,
+          "predicted_interval_low_pct": 13.07,
+          "predicted_expected_return_pct": 23.79,
+          "predicted_interval_high_pct": 43.26,
+          "prediction_error_pct": -6.2,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra Components Ltd (Sim-139)",
+          "slug": "sim-hist-mainboard-139",
+          "sector": "Healthcare",
+          "listing_date": "2022-04-03",
+          "issue_price": 224.0,
+          "actual_listing_open_price": 224.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 16.5,
+          "predicted_expected_return_pct": 36.92,
+          "predicted_interval_high_pct": 52.52,
+          "prediction_error_pct": -36.92,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi Components Ltd (Sim-138)",
+          "slug": "sim-hist-mainboard-138",
+          "sector": "Financial Services",
+          "listing_date": "2022-03-05",
+          "issue_price": 560.0,
+          "actual_listing_open_price": 882.53,
+          "actual_listing_return_pct": 57.59,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 20.67,
+          "predicted_expected_return_pct": 36.8,
+          "predicted_interval_high_pct": 49.62,
+          "prediction_error_pct": 20.79,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej Components Ltd (Sim-137)",
+          "slug": "sim-hist-mainboard-137",
+          "sector": "Technology",
+          "listing_date": "2022-03-04",
+          "issue_price": 517.0,
+          "actual_listing_open_price": 642.81,
+          "actual_listing_return_pct": 24.33,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 14.55,
+          "predicted_expected_return_pct": 32.64,
+          "predicted_interval_high_pct": 49.8,
+          "prediction_error_pct": -8.31,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi Components Ltd (Sim-136)",
+          "slug": "sim-hist-mainboard-136",
+          "sector": "Logistics",
+          "listing_date": "2022-01-21",
+          "issue_price": 250.0,
+          "actual_listing_open_price": 250.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 15.38,
+          "predicted_expected_return_pct": 21.75,
+          "predicted_interval_high_pct": 42.99,
+          "prediction_error_pct": -21.75,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra Components Ltd (Sim-135)",
+          "slug": "sim-hist-mainboard-135",
+          "sector": "Chemicals",
+          "listing_date": "2021-12-24",
+          "issue_price": 312.0,
+          "actual_listing_open_price": 338.08,
+          "actual_listing_return_pct": 8.36,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 13.72,
+          "predicted_expected_return_pct": 29.91,
+          "predicted_interval_high_pct": 45.96,
+          "prediction_error_pct": -21.55,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal Components Ltd (Sim-134)",
+          "slug": "sim-hist-mainboard-134",
+          "sector": "Energy & Infra",
+          "listing_date": "2021-12-16",
+          "issue_price": 150.0,
+          "actual_listing_open_price": 206.7,
+          "actual_listing_return_pct": 37.8,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 15.68,
+          "predicted_expected_return_pct": 37.9,
+          "predicted_interval_high_pct": 54.08,
+          "prediction_error_pct": -0.1,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri Components Ltd (Sim-133)",
+          "slug": "sim-hist-mainboard-133",
+          "sector": "Consumer",
+          "listing_date": "2021-12-04",
+          "issue_price": 1076.0,
+          "actual_listing_open_price": 1374.64,
+          "actual_listing_return_pct": 27.75,
+          "predicted_prob_positive_pct": 90.8,
+          "predicted_interval_low_pct": 15.56,
+          "predicted_expected_return_pct": 36.25,
+          "predicted_interval_high_pct": 52.8,
+          "prediction_error_pct": -8.5,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya Components Ltd (Sim-132)",
+          "slug": "sim-hist-mainboard-132",
+          "sector": "Industrials",
+          "listing_date": "2021-11-28",
+          "issue_price": 382.0,
+          "actual_listing_open_price": 426.14,
+          "actual_listing_return_pct": 11.55,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 12.0,
+          "predicted_expected_return_pct": 20.27,
+          "predicted_interval_high_pct": 43.16,
+          "prediction_error_pct": -8.72,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari Components Ltd (Sim-131)",
+          "slug": "sim-hist-mainboard-131",
+          "sector": "Healthcare",
+          "listing_date": "2021-11-26",
+          "issue_price": 800.0,
+          "actual_listing_open_price": 1010.86,
+          "actual_listing_return_pct": 26.36,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 16.73,
+          "predicted_expected_return_pct": 40.51,
+          "predicted_interval_high_pct": 45.91,
+          "prediction_error_pct": -14.15,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura Components Ltd (Sim-130)",
+          "slug": "sim-hist-mainboard-130",
+          "sector": "Financial Services",
+          "listing_date": "2021-08-28",
+          "issue_price": 568.0,
+          "actual_listing_open_price": 777.33,
+          "actual_listing_return_pct": 36.85,
+          "predicted_prob_positive_pct": 91.9,
+          "predicted_interval_low_pct": 12.87,
+          "predicted_expected_return_pct": 40.6,
+          "predicted_interval_high_pct": 50.93,
+          "prediction_error_pct": -3.75,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga Components Ltd (Sim-129)",
+          "slug": "sim-hist-mainboard-129",
+          "sector": "Technology",
+          "listing_date": "2021-08-11",
+          "issue_price": 169.0,
+          "actual_listing_open_price": 176.78,
+          "actual_listing_return_pct": 4.6,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 13.47,
+          "predicted_expected_return_pct": 22.09,
+          "predicted_interval_high_pct": 41.16,
+          "prediction_error_pct": -17.49,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli Components Ltd (Sim-128)",
+          "slug": "sim-hist-mainboard-128",
+          "sector": "Logistics",
+          "listing_date": "2021-04-21",
+          "issue_price": 818.0,
+          "actual_listing_open_price": 1181.25,
+          "actual_listing_return_pct": 44.41,
+          "predicted_prob_positive_pct": 89.7,
+          "predicted_interval_low_pct": 17.17,
+          "predicted_expected_return_pct": 33.49,
+          "predicted_interval_high_pct": 42.34,
+          "prediction_error_pct": 10.92,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan Components Ltd (Sim-127)",
+          "slug": "sim-hist-mainboard-127",
+          "sector": "Chemicals",
+          "listing_date": "2021-03-28",
+          "issue_price": 979.0,
+          "actual_listing_open_price": 1337.64,
+          "actual_listing_return_pct": 36.63,
+          "predicted_prob_positive_pct": 91.2,
+          "predicted_interval_low_pct": 14.39,
+          "predicted_expected_return_pct": 24.09,
+          "predicted_interval_high_pct": 48.67,
+          "prediction_error_pct": 12.54,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan Components Ltd (Sim-126)",
+          "slug": "sim-hist-mainboard-126",
+          "sector": "Energy & Infra",
+          "listing_date": "2021-03-15",
+          "issue_price": 274.0,
+          "actual_listing_open_price": 317.94,
+          "actual_listing_return_pct": 16.04,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 13.25,
+          "predicted_expected_return_pct": 24.2,
+          "predicted_interval_high_pct": 57.49,
+          "prediction_error_pct": -8.16,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus Components Ltd (Sim-125)",
+          "slug": "sim-hist-mainboard-125",
+          "sector": "Consumer",
+          "listing_date": "2021-03-14",
+          "issue_price": 1340.0,
+          "actual_listing_open_price": 1790.94,
+          "actual_listing_return_pct": 33.65,
+          "predicted_prob_positive_pct": 93.1,
+          "predicted_interval_low_pct": 14.56,
+          "predicted_expected_return_pct": 29.6,
+          "predicted_interval_high_pct": 45.78,
+          "prediction_error_pct": 4.05,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri Components Ltd (Sim-124)",
+          "slug": "sim-hist-mainboard-124",
+          "sector": "Industrials",
+          "listing_date": "2021-03-11",
+          "issue_price": 1381.0,
+          "actual_listing_open_price": 1997.13,
+          "actual_listing_return_pct": 44.61,
+          "predicted_prob_positive_pct": 92.9,
+          "predicted_interval_low_pct": 17.18,
+          "predicted_expected_return_pct": 35.86,
+          "predicted_interval_high_pct": 41.56,
+          "prediction_error_pct": 8.75,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega Components Ltd (Sim-123)",
+          "slug": "sim-hist-mainboard-123",
+          "sector": "Healthcare",
+          "listing_date": "2021-02-18",
+          "issue_price": 617.0,
+          "actual_listing_open_price": 695.66,
+          "actual_listing_return_pct": 12.75,
+          "predicted_prob_positive_pct": 89.5,
+          "predicted_interval_low_pct": 20.65,
+          "predicted_expected_return_pct": 35.55,
+          "predicted_interval_high_pct": 39.87,
+          "prediction_error_pct": -22.8,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri Components Ltd (Sim-122)",
+          "slug": "sim-hist-mainboard-122",
+          "sector": "Financial Services",
+          "listing_date": "2021-02-10",
+          "issue_price": 1107.0,
+          "actual_listing_open_price": 1107.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 90.8,
+          "predicted_interval_low_pct": 15.0,
+          "predicted_expected_return_pct": 33.34,
+          "predicted_interval_high_pct": 44.72,
+          "prediction_error_pct": -33.34,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada Components Ltd (Sim-121)",
+          "slug": "sim-hist-mainboard-121",
+          "sector": "Technology",
+          "listing_date": "2021-02-04",
+          "issue_price": 742.0,
+          "actual_listing_open_price": 1112.51,
+          "actual_listing_return_pct": 49.93,
+          "predicted_prob_positive_pct": 91.4,
+          "predicted_interval_low_pct": 12.26,
+          "predicted_expected_return_pct": 37.26,
+          "predicted_interval_high_pct": 46.09,
+          "prediction_error_pct": 12.67,
+          "evaluation_type": "chronological_backtest"
+        }
+      ]
+    },
+    "after_close": {
+      "winning_model": "catboost",
+      "ensemble_adopted": false,
+      "active_features": [
+        "revenue_cagr_3y_pct",
+        "pat_growth_pct",
+        "ebitda_margin_pct",
+        "debt_to_equity",
+        "roe_pct",
+        "roce_pct",
+        "eps_growth_pct",
+        "ocf_to_pat_ratio",
+        "ipo_pe_ratio",
+        "peer_median_pe",
+        "relative_pe_discount",
+        "is_loss_making",
+        "pb_ratio",
+        "ev_ebitda",
+        "log_qib_x",
+        "log_nii_x",
+        "log_retail_x",
+        "qib_momentum_x",
+        "nifty_5d_return_pct",
+        "nifty_10d_return_pct",
+        "nifty_30d_return_pct",
+        "india_vix",
+        "sector_30d_return_pct",
+        "market_breadth_adv_dec",
+        "recent_ipo_avg_gain_pct",
+        "log_issue_size_cr",
+        "fresh_issue_pct",
+        "ofs_pct",
+        "promoter_dilution_pct",
+        "company_age_years",
+        "lead_manager_hist_pos_rate",
+        "news_sentiment_score",
+        "sector_sentiment_score",
+        "rhp_risk_score"
+      ],
+      "sample_size_total": 180,
+      "sample_size_unseen_test": 78,
+      "quantile_metrics": {
+        "mae_return_pct": 12.57,
+        "interval_coverage_80pct": 60.3
+      },
+      "baseline_comparison": {
+        "baseline_brier": 0.08184317726650545,
+        "winning_brier": 0.0811,
+        "brier_improvement": 0.0007,
+        "baseline_roc_auc": 0.4476861167002012,
+        "winning_roc_auc": 0.6016
+      },
+      "models": {
+        "historical_base_rate": {
+          "sample_size": 78,
+          "brier_score": 0.0818,
+          "log_loss": 0.303,
+          "roc_auc": 0.4477,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9156,
+              "observed_positive_rate": 0.9231
+            },
+            {
+              "predicted_prob_mean": 0.9216,
+              "observed_positive_rate": 0.9231
+            },
+            {
+              "predicted_prob_mean": 0.9219,
+              "observed_positive_rate": 0.8846
+            }
+          ]
+        },
+        "logistic_regression": {
+          "sample_size": 78,
+          "brier_score": 0.0851,
+          "log_loss": 0.3274,
+          "roc_auc": 0.3119,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8729,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9095,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.921,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9282,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9404,
+              "observed_positive_rate": 0.8125
+            }
+          ]
+        },
+        "random_forest": {
+          "sample_size": 78,
+          "brier_score": 0.0831,
+          "log_loss": 0.3101,
+          "roc_auc": 0.3903,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8869,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9101,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9194,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9259,
+              "observed_positive_rate": 0.7333
+            },
+            {
+              "predicted_prob_mean": 0.9373,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        },
+        "xgboost": {
+          "sample_size": 78,
+          "brier_score": 0.0815,
+          "log_loss": 0.2995,
+          "roc_auc": 0.6278,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8975,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.912,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9156,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9201,
+              "observed_positive_rate": 0.9333
+            },
+            {
+              "predicted_prob_mean": 0.9345,
+              "observed_positive_rate": 1.0
+            }
+          ]
+        },
+        "lightgbm": {
+          "sample_size": 78,
+          "brier_score": 0.0826,
+          "log_loss": 0.3038,
+          "roc_auc": 0.499,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8869,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9077,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9123,
+              "observed_positive_rate": 0.75
+            },
+            {
+              "predicted_prob_mean": 0.9146,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9337,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        },
+        "catboost": {
+          "sample_size": 78,
+          "brier_score": 0.0811,
+          "log_loss": 0.2977,
+          "roc_auc": 0.6016,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.9003,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.906,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9094,
+              "observed_positive_rate": 0.875
+            },
+            {
+              "predicted_prob_mean": 0.9134,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9296,
+              "observed_positive_rate": 0.9375
+            }
+          ]
+        },
+        "tree_ensemble": {
+          "sample_size": 78,
+          "brier_score": 0.0815,
+          "log_loss": 0.3001,
+          "roc_auc": 0.6076,
+          "precision": 0.9103,
+          "recall": 1.0,
+          "f1_score": 0.953,
+          "calibration_bins": [
+            {
+              "predicted_prob_mean": 0.8992,
+              "observed_positive_rate": 0.9375
+            },
+            {
+              "predicted_prob_mean": 0.9094,
+              "observed_positive_rate": 0.7333
+            },
+            {
+              "predicted_prob_mean": 0.9133,
+              "observed_positive_rate": 1.0
+            },
+            {
+              "predicted_prob_mean": 0.9158,
+              "observed_positive_rate": 0.8667
+            },
+            {
+              "predicted_prob_mean": 0.9269,
+              "observed_positive_rate": 1.0
+            }
+          ]
+        }
+      },
+      "yearly_performance": [
+        {
+          "year": "2020",
+          "count": 16,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9135,
+          "brier_score": 0.0077
+        },
+        {
+          "year": "2021",
+          "count": 17,
+          "actual_positive_rate": 0.8824,
+          "mean_pred_prob": 0.9097,
+          "brier_score": 0.1033
+        },
+        {
+          "year": "2022",
+          "count": 24,
+          "actual_positive_rate": 0.875,
+          "mean_pred_prob": 0.9145,
+          "brier_score": 0.1106
+        },
+        {
+          "year": "2023",
+          "count": 21,
+          "actual_positive_rate": 0.9048,
+          "mean_pred_prob": 0.909,
+          "brier_score": 0.0852
+        }
+      ],
+      "sector_performance": [
+        {
+          "sector": "Chemicals",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.911
+        },
+        {
+          "sector": "Consumer",
+          "count": 9,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9103
+        },
+        {
+          "sector": "Energy & Infra",
+          "count": 9,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.9092
+        },
+        {
+          "sector": "Financial Services",
+          "count": 10,
+          "actual_positive_rate": 0.8,
+          "mean_pred_prob": 0.9108
+        },
+        {
+          "sector": "Healthcare",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.9119
+        },
+        {
+          "sector": "Industrials",
+          "count": 10,
+          "actual_positive_rate": 1.0,
+          "mean_pred_prob": 0.913
+        },
+        {
+          "sector": "Logistics",
+          "count": 10,
+          "actual_positive_rate": 0.8,
+          "mean_pred_prob": 0.9107
+        },
+        {
+          "sector": "Technology",
+          "count": 10,
+          "actual_positive_rate": 0.9,
+          "mean_pred_prob": 0.917
+        }
+      ],
+      "probability_bucket_analysis": [
+        {
+          "bucket": "80-100%",
+          "count": 78,
+          "predicted_avg_pct": 91.2,
+          "actual_positive_pct": 91.0
+        }
+      ],
+      "data_drift": {
+        "drifted_feature_count": 0,
+        "top_drifted_features": []
+      },
+      "historical_records": [
+        {
+          "company_name": "Tapi MedTech Ltd (Sim-180)",
+          "slug": "sim-hist-mainboard-180",
+          "sector": "Industrials",
+          "listing_date": "2023-08-22",
+          "issue_price": 538.0,
+          "actual_listing_open_price": 731.16,
+          "actual_listing_return_pct": 35.9,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 11.81,
+          "predicted_expected_return_pct": 28.88,
+          "predicted_interval_high_pct": 38.5,
+          "prediction_error_pct": 7.02,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra MedTech Ltd (Sim-179)",
+          "slug": "sim-hist-mainboard-179",
+          "sector": "Healthcare",
+          "listing_date": "2023-08-14",
+          "issue_price": 531.0,
+          "actual_listing_open_price": 794.78,
+          "actual_listing_return_pct": 49.68,
+          "predicted_prob_positive_pct": 90.8,
+          "predicted_interval_low_pct": 13.15,
+          "predicted_expected_return_pct": 36.94,
+          "predicted_interval_high_pct": 42.48,
+          "prediction_error_pct": 12.74,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi MedTech Ltd (Sim-178)",
+          "slug": "sim-hist-mainboard-178",
+          "sector": "Financial Services",
+          "listing_date": "2023-08-11",
+          "issue_price": 990.0,
+          "actual_listing_open_price": 1368.2,
+          "actual_listing_return_pct": 38.2,
+          "predicted_prob_positive_pct": 90.4,
+          "predicted_interval_low_pct": 17.43,
+          "predicted_expected_return_pct": 28.3,
+          "predicted_interval_high_pct": 35.84,
+          "prediction_error_pct": 9.9,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej MedTech Ltd (Sim-177)",
+          "slug": "sim-hist-mainboard-177",
+          "sector": "Technology",
+          "listing_date": "2023-08-02",
+          "issue_price": 992.0,
+          "actual_listing_open_price": 1113.26,
+          "actual_listing_return_pct": 12.22,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 8.48,
+          "predicted_expected_return_pct": 31.07,
+          "predicted_interval_high_pct": 43.81,
+          "prediction_error_pct": -18.85,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi MedTech Ltd (Sim-176)",
+          "slug": "sim-hist-mainboard-176",
+          "sector": "Logistics",
+          "listing_date": "2023-07-24",
+          "issue_price": 120.0,
+          "actual_listing_open_price": 120.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 90.5,
+          "predicted_interval_low_pct": 7.76,
+          "predicted_expected_return_pct": 32.49,
+          "predicted_interval_high_pct": 45.09,
+          "prediction_error_pct": -32.49,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra MedTech Ltd (Sim-175)",
+          "slug": "sim-hist-mainboard-175",
+          "sector": "Chemicals",
+          "listing_date": "2023-07-20",
+          "issue_price": 1415.0,
+          "actual_listing_open_price": 1880.53,
+          "actual_listing_return_pct": 32.9,
+          "predicted_prob_positive_pct": 91.8,
+          "predicted_interval_low_pct": 1.92,
+          "predicted_expected_return_pct": 19.91,
+          "predicted_interval_high_pct": 43.39,
+          "prediction_error_pct": 12.99,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal MedTech Ltd (Sim-174)",
+          "slug": "sim-hist-mainboard-174",
+          "sector": "Energy & Infra",
+          "listing_date": "2023-07-19",
+          "issue_price": 1225.0,
+          "actual_listing_open_price": 1616.37,
+          "actual_listing_return_pct": 31.95,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 12.93,
+          "predicted_expected_return_pct": 28.21,
+          "predicted_interval_high_pct": 41.68,
+          "prediction_error_pct": 3.74,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri MedTech Ltd (Sim-173)",
+          "slug": "sim-hist-mainboard-173",
+          "sector": "Consumer",
+          "listing_date": "2023-07-12",
+          "issue_price": 1009.0,
+          "actual_listing_open_price": 1467.96,
+          "actual_listing_return_pct": 45.49,
+          "predicted_prob_positive_pct": 90.1,
+          "predicted_interval_low_pct": 13.15,
+          "predicted_expected_return_pct": 30.72,
+          "predicted_interval_high_pct": 45.34,
+          "prediction_error_pct": 14.77,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya MedTech Ltd (Sim-172)",
+          "slug": "sim-hist-mainboard-172",
+          "sector": "Industrials",
+          "listing_date": "2023-07-11",
+          "issue_price": 597.0,
+          "actual_listing_open_price": 811.53,
+          "actual_listing_return_pct": 35.93,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 11.11,
+          "predicted_expected_return_pct": 18.32,
+          "predicted_interval_high_pct": 35.17,
+          "prediction_error_pct": 17.61,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari MedTech Ltd (Sim-171)",
+          "slug": "sim-hist-mainboard-171",
+          "sector": "Healthcare",
+          "listing_date": "2023-06-23",
+          "issue_price": 208.0,
+          "actual_listing_open_price": 257.29,
+          "actual_listing_return_pct": 23.7,
+          "predicted_prob_positive_pct": 92.2,
+          "predicted_interval_low_pct": 11.76,
+          "predicted_expected_return_pct": 27.72,
+          "predicted_interval_high_pct": 43.39,
+          "prediction_error_pct": -4.02,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura MedTech Ltd (Sim-170)",
+          "slug": "sim-hist-mainboard-170",
+          "sector": "Financial Services",
+          "listing_date": "2023-06-14",
+          "issue_price": 1414.0,
+          "actual_listing_open_price": 1400.97,
+          "actual_listing_return_pct": -0.92,
+          "predicted_prob_positive_pct": 90.1,
+          "predicted_interval_low_pct": 8.79,
+          "predicted_expected_return_pct": 18.96,
+          "predicted_interval_high_pct": 36.56,
+          "prediction_error_pct": -19.88,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga MedTech Ltd (Sim-169)",
+          "slug": "sim-hist-mainboard-169",
+          "sector": "Technology",
+          "listing_date": "2023-05-30",
+          "issue_price": 410.0,
+          "actual_listing_open_price": 594.66,
+          "actual_listing_return_pct": 45.04,
+          "predicted_prob_positive_pct": 90.7,
+          "predicted_interval_low_pct": 13.15,
+          "predicted_expected_return_pct": 39.24,
+          "predicted_interval_high_pct": 42.5,
+          "prediction_error_pct": 5.8,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli MedTech Ltd (Sim-168)",
+          "slug": "sim-hist-mainboard-168",
+          "sector": "Logistics",
+          "listing_date": "2023-05-19",
+          "issue_price": 267.0,
+          "actual_listing_open_price": 330.59,
+          "actual_listing_return_pct": 23.82,
+          "predicted_prob_positive_pct": 93.9,
+          "predicted_interval_low_pct": 5.47,
+          "predicted_expected_return_pct": 25.29,
+          "predicted_interval_high_pct": 42.59,
+          "prediction_error_pct": -1.47,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan MedTech Ltd (Sim-167)",
+          "slug": "sim-hist-mainboard-167",
+          "sector": "Chemicals",
+          "listing_date": "2023-05-16",
+          "issue_price": 655.0,
+          "actual_listing_open_price": 786.9,
+          "actual_listing_return_pct": 20.14,
+          "predicted_prob_positive_pct": 90.0,
+          "predicted_interval_low_pct": 13.53,
+          "predicted_expected_return_pct": 28.73,
+          "predicted_interval_high_pct": 36.07,
+          "prediction_error_pct": -8.59,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan MedTech Ltd (Sim-166)",
+          "slug": "sim-hist-mainboard-166",
+          "sector": "Energy & Infra",
+          "listing_date": "2023-05-03",
+          "issue_price": 943.0,
+          "actual_listing_open_price": 1306.23,
+          "actual_listing_return_pct": 38.52,
+          "predicted_prob_positive_pct": 91.4,
+          "predicted_interval_low_pct": 8.22,
+          "predicted_expected_return_pct": 15.29,
+          "predicted_interval_high_pct": 38.69,
+          "prediction_error_pct": 23.23,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus MedTech Ltd (Sim-165)",
+          "slug": "sim-hist-mainboard-165",
+          "sector": "Consumer",
+          "listing_date": "2023-04-28",
+          "issue_price": 114.0,
+          "actual_listing_open_price": 156.08,
+          "actual_listing_return_pct": 36.91,
+          "predicted_prob_positive_pct": 89.8,
+          "predicted_interval_low_pct": 13.38,
+          "predicted_expected_return_pct": 28.03,
+          "predicted_interval_high_pct": 38.13,
+          "prediction_error_pct": 8.88,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri MedTech Ltd (Sim-164)",
+          "slug": "sim-hist-mainboard-164",
+          "sector": "Industrials",
+          "listing_date": "2023-04-21",
+          "issue_price": 692.0,
+          "actual_listing_open_price": 854.62,
+          "actual_listing_return_pct": 23.5,
+          "predicted_prob_positive_pct": 92.3,
+          "predicted_interval_low_pct": 14.87,
+          "predicted_expected_return_pct": 24.97,
+          "predicted_interval_high_pct": 43.92,
+          "prediction_error_pct": -1.47,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega MedTech Ltd (Sim-163)",
+          "slug": "sim-hist-mainboard-163",
+          "sector": "Healthcare",
+          "listing_date": "2023-02-27",
+          "issue_price": 135.0,
+          "actual_listing_open_price": 160.1,
+          "actual_listing_return_pct": 18.59,
+          "predicted_prob_positive_pct": 90.4,
+          "predicted_interval_low_pct": 10.36,
+          "predicted_expected_return_pct": 30.29,
+          "predicted_interval_high_pct": 39.63,
+          "prediction_error_pct": -11.7,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri MedTech Ltd (Sim-162)",
+          "slug": "sim-hist-mainboard-162",
+          "sector": "Financial Services",
+          "listing_date": "2023-02-22",
+          "issue_price": 552.0,
+          "actual_listing_open_price": 864.37,
+          "actual_listing_return_pct": 56.59,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 11.4,
+          "predicted_expected_return_pct": 31.46,
+          "predicted_interval_high_pct": 44.03,
+          "prediction_error_pct": 25.13,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada MedTech Ltd (Sim-161)",
+          "slug": "sim-hist-mainboard-161",
+          "sector": "Technology",
+          "listing_date": "2023-01-27",
+          "issue_price": 828.0,
+          "actual_listing_open_price": 988.32,
+          "actual_listing_return_pct": 19.36,
+          "predicted_prob_positive_pct": 90.0,
+          "predicted_interval_low_pct": 11.09,
+          "predicted_expected_return_pct": 23.99,
+          "predicted_interval_high_pct": 37.0,
+          "prediction_error_pct": -4.63,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tapi FinServe Ltd (Sim-160)",
+          "slug": "sim-hist-mainboard-160",
+          "sector": "Logistics",
+          "listing_date": "2023-01-22",
+          "issue_price": 783.0,
+          "actual_listing_open_price": 1137.65,
+          "actual_listing_return_pct": 45.29,
+          "predicted_prob_positive_pct": 90.0,
+          "predicted_interval_low_pct": 13.53,
+          "predicted_expected_return_pct": 39.43,
+          "predicted_interval_high_pct": 40.68,
+          "prediction_error_pct": 5.86,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra FinServe Ltd (Sim-159)",
+          "slug": "sim-hist-mainboard-159",
+          "sector": "Chemicals",
+          "listing_date": "2022-11-30",
+          "issue_price": 400.0,
+          "actual_listing_open_price": 491.84,
+          "actual_listing_return_pct": 22.96,
+          "predicted_prob_positive_pct": 94.1,
+          "predicted_interval_low_pct": 6.49,
+          "predicted_expected_return_pct": 10.24,
+          "predicted_interval_high_pct": 42.21,
+          "prediction_error_pct": 12.72,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi FinServe Ltd (Sim-158)",
+          "slug": "sim-hist-mainboard-158",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-11-10",
+          "issue_price": 1036.0,
+          "actual_listing_open_price": 1668.31,
+          "actual_listing_return_pct": 61.03,
+          "predicted_prob_positive_pct": 91.4,
+          "predicted_interval_low_pct": 11.9,
+          "predicted_expected_return_pct": 40.19,
+          "predicted_interval_high_pct": 44.49,
+          "prediction_error_pct": 20.84,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej FinServe Ltd (Sim-157)",
+          "slug": "sim-hist-mainboard-157",
+          "sector": "Consumer",
+          "listing_date": "2022-11-09",
+          "issue_price": 643.0,
+          "actual_listing_open_price": 848.08,
+          "actual_listing_return_pct": 31.89,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 12.44,
+          "predicted_expected_return_pct": 22.31,
+          "predicted_interval_high_pct": 41.63,
+          "prediction_error_pct": 9.58,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi FinServe Ltd (Sim-156)",
+          "slug": "sim-hist-mainboard-156",
+          "sector": "Industrials",
+          "listing_date": "2022-11-08",
+          "issue_price": 499.0,
+          "actual_listing_open_price": 580.41,
+          "actual_listing_return_pct": 16.31,
+          "predicted_prob_positive_pct": 92.0,
+          "predicted_interval_low_pct": 11.73,
+          "predicted_expected_return_pct": 17.95,
+          "predicted_interval_high_pct": 37.0,
+          "prediction_error_pct": -1.64,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra FinServe Ltd (Sim-155)",
+          "slug": "sim-hist-mainboard-155",
+          "sector": "Healthcare",
+          "listing_date": "2022-09-22",
+          "issue_price": 1092.0,
+          "actual_listing_open_price": 1155.5,
+          "actual_listing_return_pct": 5.82,
+          "predicted_prob_positive_pct": 90.4,
+          "predicted_interval_low_pct": 5.62,
+          "predicted_expected_return_pct": 16.81,
+          "predicted_interval_high_pct": 31.0,
+          "prediction_error_pct": -10.99,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal FinServe Ltd (Sim-154)",
+          "slug": "sim-hist-mainboard-154",
+          "sector": "Financial Services",
+          "listing_date": "2022-09-04",
+          "issue_price": 1086.0,
+          "actual_listing_open_price": 1088.22,
+          "actual_listing_return_pct": 0.2,
+          "predicted_prob_positive_pct": 91.1,
+          "predicted_interval_low_pct": 13.65,
+          "predicted_expected_return_pct": 24.42,
+          "predicted_interval_high_pct": 39.05,
+          "prediction_error_pct": -24.22,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri FinServe Ltd (Sim-153)",
+          "slug": "sim-hist-mainboard-153",
+          "sector": "Technology",
+          "listing_date": "2022-09-03",
+          "issue_price": 1094.0,
+          "actual_listing_open_price": 1514.68,
+          "actual_listing_return_pct": 38.45,
+          "predicted_prob_positive_pct": 94.1,
+          "predicted_interval_low_pct": 11.51,
+          "predicted_expected_return_pct": 16.91,
+          "predicted_interval_high_pct": 40.29,
+          "prediction_error_pct": 21.54,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya FinServe Ltd (Sim-152)",
+          "slug": "sim-hist-mainboard-152",
+          "sector": "Logistics",
+          "listing_date": "2022-09-01",
+          "issue_price": 1138.0,
+          "actual_listing_open_price": 1411.93,
+          "actual_listing_return_pct": 24.07,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 14.91,
+          "predicted_expected_return_pct": 33.75,
+          "predicted_interval_high_pct": 30.71,
+          "prediction_error_pct": -9.68,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari FinServe Ltd (Sim-151)",
+          "slug": "sim-hist-mainboard-151",
+          "sector": "Chemicals",
+          "listing_date": "2022-08-22",
+          "issue_price": 517.0,
+          "actual_listing_open_price": 667.97,
+          "actual_listing_return_pct": 29.2,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 15.45,
+          "predicted_expected_return_pct": 34.39,
+          "predicted_interval_high_pct": 39.93,
+          "prediction_error_pct": -5.19,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura FinServe Ltd (Sim-150)",
+          "slug": "sim-hist-mainboard-150",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-08-20",
+          "issue_price": 529.0,
+          "actual_listing_open_price": 582.38,
+          "actual_listing_return_pct": 10.09,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 13.16,
+          "predicted_expected_return_pct": 17.37,
+          "predicted_interval_high_pct": 37.77,
+          "prediction_error_pct": -7.28,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga FinServe Ltd (Sim-149)",
+          "slug": "sim-hist-mainboard-149",
+          "sector": "Consumer",
+          "listing_date": "2022-08-18",
+          "issue_price": 360.0,
+          "actual_listing_open_price": 460.47,
+          "actual_listing_return_pct": 27.91,
+          "predicted_prob_positive_pct": 90.8,
+          "predicted_interval_low_pct": 12.99,
+          "predicted_expected_return_pct": 40.1,
+          "predicted_interval_high_pct": 47.66,
+          "prediction_error_pct": -12.19,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli FinServe Ltd (Sim-148)",
+          "slug": "sim-hist-mainboard-148",
+          "sector": "Industrials",
+          "listing_date": "2022-07-10",
+          "issue_price": 834.0,
+          "actual_listing_open_price": 863.89,
+          "actual_listing_return_pct": 3.58,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 16.49,
+          "predicted_expected_return_pct": 17.66,
+          "predicted_interval_high_pct": 41.4,
+          "prediction_error_pct": -14.08,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan FinServe Ltd (Sim-147)",
+          "slug": "sim-hist-mainboard-147",
+          "sector": "Healthcare",
+          "listing_date": "2022-06-29",
+          "issue_price": 1447.0,
+          "actual_listing_open_price": 1871.56,
+          "actual_listing_return_pct": 29.34,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 12.46,
+          "predicted_expected_return_pct": 29.75,
+          "predicted_interval_high_pct": 40.59,
+          "prediction_error_pct": -0.41,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan FinServe Ltd (Sim-146)",
+          "slug": "sim-hist-mainboard-146",
+          "sector": "Financial Services",
+          "listing_date": "2022-06-26",
+          "issue_price": 1390.0,
+          "actual_listing_open_price": 1395.22,
+          "actual_listing_return_pct": 0.38,
+          "predicted_prob_positive_pct": 91.4,
+          "predicted_interval_low_pct": 13.23,
+          "predicted_expected_return_pct": 23.82,
+          "predicted_interval_high_pct": 38.96,
+          "prediction_error_pct": -23.44,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus FinServe Ltd (Sim-145)",
+          "slug": "sim-hist-mainboard-145",
+          "sector": "Technology",
+          "listing_date": "2022-06-24",
+          "issue_price": 405.0,
+          "actual_listing_open_price": 405.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 92.0,
+          "predicted_interval_low_pct": 7.29,
+          "predicted_expected_return_pct": 18.36,
+          "predicted_interval_high_pct": 37.1,
+          "prediction_error_pct": -18.36,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri FinServe Ltd (Sim-144)",
+          "slug": "sim-hist-mainboard-144",
+          "sector": "Logistics",
+          "listing_date": "2022-06-06",
+          "issue_price": 1134.0,
+          "actual_listing_open_price": 1621.22,
+          "actual_listing_return_pct": 42.96,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 14.63,
+          "predicted_expected_return_pct": 38.89,
+          "predicted_interval_high_pct": 43.5,
+          "prediction_error_pct": 4.07,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega FinServe Ltd (Sim-143)",
+          "slug": "sim-hist-mainboard-143",
+          "sector": "Chemicals",
+          "listing_date": "2022-05-05",
+          "issue_price": 1053.0,
+          "actual_listing_open_price": 1357.34,
+          "actual_listing_return_pct": 28.9,
+          "predicted_prob_positive_pct": 90.8,
+          "predicted_interval_low_pct": 16.27,
+          "predicted_expected_return_pct": 33.9,
+          "predicted_interval_high_pct": 43.1,
+          "prediction_error_pct": -5.0,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri FinServe Ltd (Sim-142)",
+          "slug": "sim-hist-mainboard-142",
+          "sector": "Energy & Infra",
+          "listing_date": "2022-04-29",
+          "issue_price": 672.0,
+          "actual_listing_open_price": 831.84,
+          "actual_listing_return_pct": 23.79,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 13.35,
+          "predicted_expected_return_pct": 39.46,
+          "predicted_interval_high_pct": 46.09,
+          "prediction_error_pct": -15.67,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada FinServe Ltd (Sim-141)",
+          "slug": "sim-hist-mainboard-141",
+          "sector": "Consumer",
+          "listing_date": "2022-04-15",
+          "issue_price": 1309.0,
+          "actual_listing_open_price": 1773.78,
+          "actual_listing_return_pct": 35.51,
+          "predicted_prob_positive_pct": 92.0,
+          "predicted_interval_low_pct": 10.26,
+          "predicted_expected_return_pct": 32.9,
+          "predicted_interval_high_pct": 48.66,
+          "prediction_error_pct": 2.61,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tapi Components Ltd (Sim-140)",
+          "slug": "sim-hist-mainboard-140",
+          "sector": "Industrials",
+          "listing_date": "2022-04-13",
+          "issue_price": 538.0,
+          "actual_listing_open_price": 632.65,
+          "actual_listing_return_pct": 17.59,
+          "predicted_prob_positive_pct": 92.6,
+          "predicted_interval_low_pct": 9.82,
+          "predicted_expected_return_pct": 21.93,
+          "predicted_interval_high_pct": 39.94,
+          "prediction_error_pct": -4.34,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Brahmaputra Components Ltd (Sim-139)",
+          "slug": "sim-hist-mainboard-139",
+          "sector": "Healthcare",
+          "listing_date": "2022-04-03",
+          "issue_price": 224.0,
+          "actual_listing_open_price": 224.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 13.95,
+          "predicted_expected_return_pct": 38.69,
+          "predicted_interval_high_pct": 41.72,
+          "prediction_error_pct": -38.69,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kosi Components Ltd (Sim-138)",
+          "slug": "sim-hist-mainboard-138",
+          "sector": "Financial Services",
+          "listing_date": "2022-03-05",
+          "issue_price": 560.0,
+          "actual_listing_open_price": 882.53,
+          "actual_listing_return_pct": 57.59,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 15.11,
+          "predicted_expected_return_pct": 42.59,
+          "predicted_interval_high_pct": 39.36,
+          "prediction_error_pct": 15.0,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sutlej Components Ltd (Sim-137)",
+          "slug": "sim-hist-mainboard-137",
+          "sector": "Technology",
+          "listing_date": "2022-03-04",
+          "issue_price": 517.0,
+          "actual_listing_open_price": 642.81,
+          "actual_listing_return_pct": 24.33,
+          "predicted_prob_positive_pct": 91.3,
+          "predicted_interval_low_pct": 8.54,
+          "predicted_expected_return_pct": 29.05,
+          "predicted_interval_high_pct": 40.17,
+          "prediction_error_pct": -4.72,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Mahanadi Components Ltd (Sim-136)",
+          "slug": "sim-hist-mainboard-136",
+          "sector": "Logistics",
+          "listing_date": "2022-01-21",
+          "issue_price": 250.0,
+          "actual_listing_open_price": 250.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 14.84,
+          "predicted_expected_return_pct": 32.62,
+          "predicted_interval_high_pct": 50.03,
+          "prediction_error_pct": -32.62,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Tungabhadra Components Ltd (Sim-135)",
+          "slug": "sim-hist-mainboard-135",
+          "sector": "Chemicals",
+          "listing_date": "2021-12-24",
+          "issue_price": 312.0,
+          "actual_listing_open_price": 338.08,
+          "actual_listing_return_pct": 8.36,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 12.9,
+          "predicted_expected_return_pct": 31.14,
+          "predicted_interval_high_pct": 42.95,
+          "prediction_error_pct": -22.78,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Chambal Components Ltd (Sim-134)",
+          "slug": "sim-hist-mainboard-134",
+          "sector": "Energy & Infra",
+          "listing_date": "2021-12-16",
+          "issue_price": 150.0,
+          "actual_listing_open_price": 206.7,
+          "actual_listing_return_pct": 37.8,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 14.95,
+          "predicted_expected_return_pct": 43.9,
+          "predicted_interval_high_pct": 51.62,
+          "prediction_error_pct": -6.1,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Nilgiri Components Ltd (Sim-133)",
+          "slug": "sim-hist-mainboard-133",
+          "sector": "Consumer",
+          "listing_date": "2021-12-04",
+          "issue_price": 1076.0,
+          "actual_listing_open_price": 1374.64,
+          "actual_listing_return_pct": 27.75,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 15.45,
+          "predicted_expected_return_pct": 39.52,
+          "predicted_interval_high_pct": 50.38,
+          "prediction_error_pct": -11.77,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vindhya Components Ltd (Sim-132)",
+          "slug": "sim-hist-mainboard-132",
+          "sector": "Industrials",
+          "listing_date": "2021-11-28",
+          "issue_price": 382.0,
+          "actual_listing_open_price": 426.14,
+          "actual_listing_return_pct": 11.55,
+          "predicted_prob_positive_pct": 91.0,
+          "predicted_interval_low_pct": 13.74,
+          "predicted_expected_return_pct": 25.08,
+          "predicted_interval_high_pct": 38.6,
+          "prediction_error_pct": -13.53,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Godavari Components Ltd (Sim-131)",
+          "slug": "sim-hist-mainboard-131",
+          "sector": "Healthcare",
+          "listing_date": "2021-11-26",
+          "issue_price": 800.0,
+          "actual_listing_open_price": 1010.86,
+          "actual_listing_return_pct": 26.36,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 16.63,
+          "predicted_expected_return_pct": 33.59,
+          "predicted_interval_high_pct": 39.21,
+          "prediction_error_pct": -7.23,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Satpura Components Ltd (Sim-130)",
+          "slug": "sim-hist-mainboard-130",
+          "sector": "Financial Services",
+          "listing_date": "2021-08-28",
+          "issue_price": 568.0,
+          "actual_listing_open_price": 777.33,
+          "actual_listing_return_pct": 36.85,
+          "predicted_prob_positive_pct": 91.6,
+          "predicted_interval_low_pct": 9.69,
+          "predicted_expected_return_pct": 35.31,
+          "predicted_interval_high_pct": 47.09,
+          "prediction_error_pct": 1.54,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Ganga Components Ltd (Sim-129)",
+          "slug": "sim-hist-mainboard-129",
+          "sector": "Technology",
+          "listing_date": "2021-08-11",
+          "issue_price": 169.0,
+          "actual_listing_open_price": 176.78,
+          "actual_listing_return_pct": 4.6,
+          "predicted_prob_positive_pct": 90.9,
+          "predicted_interval_low_pct": 12.42,
+          "predicted_expected_return_pct": 27.47,
+          "predicted_interval_high_pct": 38.27,
+          "prediction_error_pct": -22.87,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Aravalli Components Ltd (Sim-128)",
+          "slug": "sim-hist-mainboard-128",
+          "sector": "Logistics",
+          "listing_date": "2021-04-21",
+          "issue_price": 818.0,
+          "actual_listing_open_price": 1181.25,
+          "actual_listing_return_pct": 44.41,
+          "predicted_prob_positive_pct": 90.0,
+          "predicted_interval_low_pct": 15.13,
+          "predicted_expected_return_pct": 28.09,
+          "predicted_interval_high_pct": 43.68,
+          "prediction_error_pct": 16.32,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Konkan Components Ltd (Sim-127)",
+          "slug": "sim-hist-mainboard-127",
+          "sector": "Chemicals",
+          "listing_date": "2021-03-28",
+          "issue_price": 979.0,
+          "actual_listing_open_price": 1337.64,
+          "actual_listing_return_pct": 36.63,
+          "predicted_prob_positive_pct": 91.8,
+          "predicted_interval_low_pct": 12.31,
+          "predicted_expected_return_pct": 18.86,
+          "predicted_interval_high_pct": 44.25,
+          "prediction_error_pct": 17.77,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Deccan Components Ltd (Sim-126)",
+          "slug": "sim-hist-mainboard-126",
+          "sector": "Energy & Infra",
+          "listing_date": "2021-03-15",
+          "issue_price": 274.0,
+          "actual_listing_open_price": 317.94,
+          "actual_listing_return_pct": 16.04,
+          "predicted_prob_positive_pct": 91.8,
+          "predicted_interval_low_pct": 10.44,
+          "predicted_expected_return_pct": 20.14,
+          "predicted_interval_high_pct": 55.4,
+          "prediction_error_pct": -4.1,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Indus Components Ltd (Sim-125)",
+          "slug": "sim-hist-mainboard-125",
+          "sector": "Consumer",
+          "listing_date": "2021-03-14",
+          "issue_price": 1340.0,
+          "actual_listing_open_price": 1790.94,
+          "actual_listing_return_pct": 33.65,
+          "predicted_prob_positive_pct": 93.2,
+          "predicted_interval_low_pct": 23.88,
+          "predicted_expected_return_pct": 31.94,
+          "predicted_interval_high_pct": 44.55,
+          "prediction_error_pct": 1.71,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Kaveri Components Ltd (Sim-124)",
+          "slug": "sim-hist-mainboard-124",
+          "sector": "Industrials",
+          "listing_date": "2021-03-11",
+          "issue_price": 1381.0,
+          "actual_listing_open_price": 1997.13,
+          "actual_listing_return_pct": 44.61,
+          "predicted_prob_positive_pct": 90.4,
+          "predicted_interval_low_pct": 12.93,
+          "predicted_expected_return_pct": 32.02,
+          "predicted_interval_high_pct": 46.36,
+          "prediction_error_pct": 12.59,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Vayuvega Components Ltd (Sim-123)",
+          "slug": "sim-hist-mainboard-123",
+          "sector": "Healthcare",
+          "listing_date": "2021-02-18",
+          "issue_price": 617.0,
+          "actual_listing_open_price": 695.66,
+          "actual_listing_return_pct": 12.75,
+          "predicted_prob_positive_pct": 90.1,
+          "predicted_interval_low_pct": 20.79,
+          "predicted_expected_return_pct": 28.85,
+          "predicted_interval_high_pct": 41.78,
+          "prediction_error_pct": -16.1,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Sahyadri Components Ltd (Sim-122)",
+          "slug": "sim-hist-mainboard-122",
+          "sector": "Financial Services",
+          "listing_date": "2021-02-10",
+          "issue_price": 1107.0,
+          "actual_listing_open_price": 1107.0,
+          "actual_listing_return_pct": 0.0,
+          "predicted_prob_positive_pct": 90.3,
+          "predicted_interval_low_pct": 14.38,
+          "predicted_expected_return_pct": 33.61,
+          "predicted_interval_high_pct": 45.87,
+          "prediction_error_pct": -33.61,
+          "evaluation_type": "chronological_backtest"
+        },
+        {
+          "company_name": "Narmada Components Ltd (Sim-121)",
+          "slug": "sim-hist-mainboard-121",
+          "sector": "Technology",
+          "listing_date": "2021-02-04",
+          "issue_price": 742.0,
+          "actual_listing_open_price": 1112.51,
+          "actual_listing_return_pct": 49.93,
+          "predicted_prob_positive_pct": 91.5,
+          "predicted_interval_low_pct": 12.74,
+          "predicted_expected_return_pct": 37.45,
+          "predicted_interval_high_pct": 49.96,
+          "prediction_error_pct": 12.48,
+          "evaluation_type": "chronological_backtest"
+        }
+      ]
+    }
+  }
+}

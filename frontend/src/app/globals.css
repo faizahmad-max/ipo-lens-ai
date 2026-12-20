@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #080b12;
+  --bg-secondary: #101520;
+  --bg-card: #151b28;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --accent-green: #00e5a0;
+  --accent-blue: #4f8cff;
+  --accent-red: #ff5263;
+  --accent-amber: #ffb547;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+}
+
+html.light {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-card: #f1f5f9;
+  --border-subtle: rgba(15, 23, 42, 0.12);
+  --accent-green: #059669;
+  --accent-blue: #2563eb;
+  --accent-red: #dc2626;
+  --accent-amber: #d97706;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  antialiased: true;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-space-grotesk), sans-serif;
+}
+
+.font-mono-num {
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-terminal-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.surface-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.surface-panel {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+}
